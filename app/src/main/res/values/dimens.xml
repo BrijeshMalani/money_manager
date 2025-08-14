@@ -1,0 +1,46 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <dimen name="box_size">64dp</dimen>
+    <dimen name="box_size_land">50dp</dimen>
+    <dimen name="border_width">0.5dp</dimen>
+
+    <dimen name="_10sdp">10dp</dimen>
+    <dimen name="_5sdp">5dp</dimen>
+    <dimen name="_3sdp">3dp</dimen>
+    <dimen name="_4sdp">4dp</dimen>
+    <dimen name="_15sdp">15dp</dimen>
+    <dimen name="_7sdp">7dp</dimen>
+    <dimen name="_100sdp">100dp</dimen>
+    <dimen name="_6sdp">6dp</dimen>
+    <dimen name="_14sdp">14dp</dimen>
+    <dimen name="_50sdp">50dp</dimen>
+    <dimen name="_255sdp">255dp</dimen>
+    <dimen name="_20sdp">20dp</dimen>
+    <dimen name="_180sdp">180dp</dimen>
+    <dimen name="_16sdp">16dp</dimen>
+    <dimen name="_18sdp">18dp</dimen>
+
+    <dimen name="actionBarSize">56dp</dimen>
+
+    <!--genaral spacing-->
+    <dimen name="spacing_small">3dp</dimen>
+    <dimen name="spacing_medium">5dp</dimen>
+    <dimen name="spacing_middle">10dp</dimen>
+    <dimen name="spacing_large">15dp</dimen>
+    <dimen name="spacing_xlarge">35dp</dimen>
+    <dimen name="spacing_xxlarge">50dp</dimen>
+    <dimen name="_40sdp">40dp</dimen>
+    <dimen name="_70sdp">70dp</dimen>
+    <dimen name="_90sdp">90dp</dimen>
+    <dimen name="_150sdp">150dp</dimen>
+    <dimen name="_45sdp">45dp</dimen>
+
+    <dimen name="_minus12sdp">-12.00dp</dimen>
+    <dimen name="_30sdp">30dp</dimen>
+    <dimen name="_2sdp">2dp</dimen>
+    <dimen name="_1sdp">1dp</dimen>
+    <dimen name="_8sdp">8dp</dimen>
+</resources>

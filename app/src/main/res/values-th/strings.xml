@@ -1,0 +1,307 @@
+<resources>
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">ลองใหม่</string>
+    <string name="alert_dialogue_success_login">คุณได้เข้าสู่ระบบบัญชีของคุณสำเร็จแล้ว!</string>
+    <string name="alert_dialogue_ok">ตกลง</string>
+    <string name="alert_dialogue_yes">ใช่</string>
+    <string name="alert_dialogue_no">ไม่</string>
+    <string name="alert_delete_category">ลบหมวดหมู่!</string>
+    <string name="alert_delete_account">ลบบัญชี!</string>
+    <string name="alert_delete_transaction">ลบธุรกรรม!</string>
+    <string name="alert_bookmark_transaction">บันทึกธุรกรรม!</string>
+    <string name="alert_exit_dialog">คุณแน่ใจหรือไม่ว่าต้องการออก?</string>
+    <string name="select_languages">เลือกภาษา</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">ข้อผิดพลาด</string>
+    <string name="backspace">ลบย้อนกลับ</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. เพิ่มการทำธุรกรรม</u></string>
+    <string name="help_desc1"><b>1. คลิกที่ปุ่ม "+"</b>\n
+    คุณจะเห็นปุ่มลอย (FAB) ที่มีเครื่องหมาย "+" ที่ด้านล่างของหน้าจอ แตะที่มันเพื่อเริ่มเพิ่มการทำธุรกรรมใหม่.\n
+    <b>2. เลือกประเภทการทำธุรกรรม</b>\n
+    เลือกว่าคุณต้องการเพิ่ม "รายได้" หรือ "ค่าใช้จ่าย" โดยการเลือกตัวเลือกที่เหมาะสม.\n
+    <b>3. กรอกรายละเอียดการทำธุรกรรม</b>\n
+    * จำนวนเงิน: กรอกจำนวนเงินของการทำธุรกรรม ตรวจสอบให้แน่ใจว่าได้กรอกตัวเลขที่ถูกต้อง.\n
+    * หมวดหมู่: เลือกหมวดหมู่ (เช่น อาหาร, การขนส่ง, เงินเดือน) ที่อธิบายการทำธุรกรรมได้ดีที่สุด.\n
+    * วันที่: เลือกวันที่ของการทำธุรกรรม โดยปริยายจะเลือกวันที่ปัจจุบัน แต่คุณสามารถเปลี่ยนได้ถ้าจำเป็น.\n
+    * หมายเหตุ (ตัวเลือก): เพิ่มหมายเหตุที่อาจช่วยให้คุณจำวัตถุประสงค์ของการทำธุรกรรมนั้นได้.\n
+    <b>4. บันทึกการทำธุรกรรม</b>\n
+    เมื่อคุณกรอกรายละเอียดทั้งหมดแล้ว ให้แตะที่ปุ่ม "บันทึก" หรือ "เพิ่มการทำธุรกรรม" เพื่อบันทึกมันลงในบันทึกของคุณ.</string>
+    <string name="help_t2"><u>2. ดูการทำธุรกรรมทั้งหมด</u></string>
+    <string name="help_desc2">คุณสามารถดูการทำธุรกรรมทั้งหมดของคุณในแท็บการทำธุรกรรม</string>
+    <string name="help_t3"><u>3. เพิ่มและจัดการหมายเหตุ</u></string>
+    <string name="help_desc3"><b>1. เพิ่มหมายเหตุให้กับการทำธุรกรรม</b>\n
+    * ขั้นตอนที่ 1: หลังจากกรอกจำนวนเงิน, หมวดหมู่ และรายละเอียดอื่น ๆ ให้หาฟิลด์ "หมายเหตุ" (ตัวเลือก).\n
+    * ขั้นตอนที่ 2: แตะที่ฟิลด์และพิมพ์รายละเอียดที่คุณต้องการจำเกี่ยวกับการทำธุรกรรมนั้น เช่น "อาหารเย็นกับเพื่อน" หรือ "เบี้ยเลี้ยงสำหรับโครงการเสร็จสิ้น".\n
+    * ขั้นตอนที่ 3: เมื่อเสร็จแล้ว ให้ดำเนินการต่อและบันทึกการทำธุรกรรม.\n
+    <b>2. ดูหรือแก้ไขหมายเหตุ</b>\n
+    * ขั้นตอนที่ 1: ไปที่แท็บ "การทำธุรกรรม" และหาการทำธุรกรรมที่คุณต้องการตรวจสอบ.\n
+    * ขั้นตอนที่ 2: แตะที่การทำธุรกรรมเพื่อเปิดรายละเอียด.\n
+    * ขั้นตอนที่ 3: เลื่อนลงไปที่ส่วน "หมายเหตุ" เพื่อดูหมายเหตุที่คุณเพิ่ม.\n
+    * ขั้นตอนที่ 4: หากคุณต้องการแก้ไข ให้คลิกที่หมายเหตุ, ทำการเปลี่ยนแปลงที่จำเป็น และบันทึก.\n
+    <b>3. ลบหมายเหตุ</b>\n
+    * ขั้นตอนที่ 1: เปิดรายละเอียดการทำธุรกรรมโดยการแตะที่การทำธุรกรรมในประวัติของคุณ.\n
+    * ขั้นตอนที่ 2: แตะที่ฟิลด์ "หมายเหตุ", ลบข้อความ แล้วบันทึกการทำธุรกรรม หมายเหตุนั้นจะถูกลบออก.</string>
+    <string name="help_t4"><u>4. ดูการทำธุรกรรมตามหมวดหมู่พร้อมกราฟ</u></string>
+    <string name="help_desc4"><b>1. เปิดส่วนสถิติ</b>\n
+    * ขั้นตอนที่ 1: เปิดแอป Money Expense &amp; Budget Manager และไปที่ส่วน "สถิติ" จากแผงควบคุมหลัก.\n
+    * ขั้นตอนที่ 2: ในส่วนนี้คุณจะพบรายงานต่างๆ ที่แยกการทำกิจกรรมทางการเงินของคุณ.\n
+    <b>2. กราฟรายได้และค่าใช้จ่าย</b>\n
+    * รายได้จะแสดงในสีหนึ่ง (เช่น เขียว), แสดงว่าคุณได้รับเงินเท่าไหร่ในแต่ละหมวดหมู่.\n
+    * ค่าใช้จ่ายจะแสดงในอีกสีหนึ่ง (เช่น แดง), แสดงว่าคุณใช้จ่ายไปเท่าไหร่ในแต่ละหมวดหมู่.\n</string>
+    <string name="help_t5"><u>5. ดูการทำธุรกรรมตามวิธีการชำระเงิน</u></string>
+    <string name="help_desc5">
+    <b>1. กรองตามวิธีการชำระเงิน</b>\n
+    * ขั้นตอนที่ 1: เปิดแอป Money Expense &amp; Budget Manager และไปที่ส่วน "บัญชี" จากแผงควบคุมหลัก.\n
+    * ขั้นตอนที่ 2: ในส่วนนี้คุณจะพบรายงานที่แยกการทำกิจกรรมทางการเงินของคุณ.\n
+    <b>2. ตรวจสอบการทำธุรกรรมที่กรองแล้ว</b>\n
+    * ตอนนี้คุณจะเห็นรายการการทำธุรกรรมทั้งหมดที่ทำด้วยวิธีการชำระเงินที่เลือก.\n
+    * สำหรับแต่ละการทำธุรกรรม คุณสามารถดูรายละเอียดได้ เช่น:\n
+    * จำนวนเงิน\n
+    * วันที่และเวลา\n
+    * หมวดหมู่\n
+    * ประเภทการทำธุรกรรม (รายได้หรือค่าใช้จ่าย)\n
+    * หมายเหตุ (ถ้ามี)\n
+    <b>3. วิเคราะห์การใช้จ่ายและรายได้ตามวิธีการชำระเงิน</b>\n
+    * ใช้ฟีเจอร์นี้เพื่อวิเคราะห์ว่าคุณใช้จ่ายหรือหารายได้จากวิธีการชำระเงินต่าง ๆ เท่าไหร่.\n
+    * คุณยังสามารถเห็นภาพรวมที่ชัดเจนขึ้นเกี่ยวกับวิธีการชำระเงินที่คุณใช้บ่อยที่สุดในการทำธุรกรรมทางการเงินของคุณ.\n</string>
+    <string name="help_t6"><u>6. ตั้งค่าการล็อคหน้าจอมือถือและล็อคแอปเพื่อความปลอดภัย</u></string>
+    <string name="help_desc6">
+    <b>1. ตั้งค่าการล็อคหน้าจอโทรศัพท์ (การตั้งค่าโทรศัพท์)</b>\n
+    * ขั้นตอนที่ 1: เปิดแท็บเพิ่มเติมและเลือกเมนูรหัสผ่าน.\n
+    * ขั้นตอนที่ 2: ไปที่ส่วนความปลอดภัยหรือหน้าจอล็อค (อาจแตกต่างกันไปตามอุปกรณ์).\n
+    * ขั้นตอนที่ 3: เลือกวิธีการล็อคหน้าจอที่คุณต้องการ: รหัสลายมือ, PIN, รหัสผ่าน, หรือการสแกนลายนิ้วมือ (หากอุปกรณ์ของคุณรองรับ).\n
+    <b>2. เปิดใช้งานการล็อคแอปสำหรับแอป Money Expense &amp; Budget Manager</b>\n
+    * ขั้นตอนที่ 1: เปิดแท็บเพิ่มเติมและเลือกเมนูรหัสผ่าน.\n
+    * ขั้นตอนที่ 2: ตั้งรหัสผ่านใหม่, รีเซ็ตรหัสผ่านใหม่, ลบรหัสผ่าน และตั้งล็อคหน้าจอโทรศัพท์เป็นรหัสผ่าน.\n
+    * ขั้นตอนที่ 3: เลือกวิธีการล็อคแอปที่คุณต้องการ:\n
+    * PIN: รหัส 4 หลักในการเข้าถึงแอป.\n
+    * ลายมือ: วาดลายมือเพื่อปลดล็อค.\n
+    * สแกนลายนิ้วมือ/ปลดล็อคใบหน้า: ใช้ข้อมูลชีวมิติของคุณเพื่อการเข้าถึงที่เร็วและปลอดภัยยิ่งขึ้น (ใช้ได้เฉพาะหากอุปกรณ์ของคุณรองรับ).\n
+    <b>4. ให้ความปลอดภัยสูงสุด</b>\n
+    * ใช้ทั้งการล็อคหน้าจอของอุปกรณ์และล็อคแอปในแอป Money Expense &amp; Budget Manager.\n
+    * เปิดใช้งานการยืนยันตัวตนทางชีวมิติสำหรับการเข้าถึงที่รวดเร็วและปลอดภัยยิ่งขึ้น.\n</string>
+    <string name="help_t7"><u>7. ตั้งค่าการเตือนความจำในแอป Money Expense &amp; Budget Manager</u></string>
+    <string name="help_desc7">
+    <b>1. เปิดส่วนการเตือนความจำ</b>\n
+    * ขั้นตอนที่ 1: เปิดแอป Money Expense &amp; Budget Manager และไปที่ส่วน "การเตือนความจำ" จากเมนูหลักหรือการตั้งค่า.\n
+    * ขั้นตอนที่ 2: แตะที่ "เพิ่มการเตือนความจำ" เพื่อสร้างใหม่.\n
+    <b>2. ตั้งค่าวันที่และเวลา</b>\n
+    * ขั้นตอนที่ 1: เลือกวันที่ที่การเตือนควรจะเกิดขึ้น คุณสามารถเลือกวันนี้, พรุ่งนี้ หรือวันที่ในอนาคต.\n
+    * ขั้นตอนที่ 2: ตั้งเวลาให้กับการแจ้งเตือน ซึ่งจะทำให้คุณได้รับการแจ้งเตือนในเวลาที่ดีที่สุดสำหรับคุณ ไม่ว่าจะเป็นตอนเช้า, บ่าย หรือเย็น.\n
+    <b>3. เพิ่มหมายเหตุ (ตัวเลือก)</b>\n
+    * ขั้นตอนที่ 1: คุณสามารถเพิ่มหมายเหตุเพื่อรายละเอียดเพิ่มเติมถ้าจำเป็น เช่น "การชำระค่าเช่าประจำเดือนตุลาคม" หรือ "การจ่ายบิลไฟฟ้า".\n
+    <b>4. บันทึกการเตือนความจำ</b>\n
+    * ขั้นตอนที่ 1: หลังจากกรอกรายละเอียดทั้งหมดแล้ว ให้แตะที่ปุ่ม "บันทึก" หรือ "ตั้งการเตือนความจำ".\n
+    * ขั้นตอนที่ 2: การเตือนจะถูกเพิ่มไปที่รายการของคุณ และคุณจะได้รับการแจ้งเตือนในเวลาที่กำหนด.\n</string>
+    <string name="help_t8"><u>8. ใช้เครื่องคิดเลขในแอป Money Expense &amp; Budget Manager</u></string>
+    <string name="help_desc8">
+    <b>1. เปิดเครื่องคิดเลข</b>\n
+    * ขั้นตอนที่ 1: เปิดแอป Money Expense &amp; Budget Manager และไปที่ส่วน "เครื่องคิดเลข" ซึ่งสามารถเข้าถึงได้จากเมนูหลักหรือผ่านปุ่มลอยในหน้าจอกรอกการทำธุรกรรม.\n
+    * ขั้นตอนที่ 2: เครื่องคิดเลขจะเปิดขึ้น พร้อมให้คุณกรอกตัวเลข.\n</string>
+    <string name="todo">TODO</string>
+    <string name="income">รายได้</string>
+    <string name="_00">00</string>
+    <string name="expenses">ค่าใช้จ่าย</string>
+    <string name="total">ทั้งหมด</string>
+    <string name="add_account">เพิ่มบัญชี</string>
+    <string name="edit_account">แก้ไขบัญชี</string>
+    <string name="save">บันทึก</string>
+    <string name="account">บัญชี</string>
+    <string name="note">หมายเหตุ</string>
+    <string name="select_date">เลือกวันที่</string>
+    <string name="select_time">เลือกเวลา</string>
+    <string name="title">หัวข้อ</string>
+    <string name="description">รายละเอียด</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">เพิ่มหมวดหมู่</string>
+    <string name="edit_category">แก้ไขหมวดหมู่</string>
+    <string name="category">หมวดหมู่</string>
+    <string name="configuration">การตั้งค่า</string>
+    <string name="income_category_setting">การตั้งค่าหมวดหมู่รายได้</string>
+    <string name="expense_category_setting">การตั้งค่าหมวดหมู่รายจ่าย</string>
+    <string name="income_expense_color">สีของรายได้และรายจ่าย</string>
+    <string name="passcode">รหัสผ่าน</string>
+    <string name="reminder">การเตือนความจำ</string>
+    <string name="we_value_your_feedback">เราคิดเห็นกับความคิดเห็นของคุณ!</string>
+    <string name="send_feedback_via_email">ส่งความคิดเห็นทางอีเมล</string>
+    <string name="leave_a_review_on_play_store">เขียนรีวิวใน Google Play</string>
+    <string name="fill_out_feedback_form">กรอกแบบฟอร์มความคิดเห็น</string>
+    <string name="forgot_password">ลืมรหัสผ่าน</string>
+    <string name="email">อีเมล</string>
+    <string name="reset_password">รีเซ็ตรหัสผ่าน</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">หมายเหตุ: เราจะส่งลิงก์เพื่อรีเซ็ตรหัสผ่านให้คุณทางอีเมล</string>
+    <string name="daily_manager_help_center">ศูนย์ช่วยเหลือการจัดการรายวัน</string>
+    <string name="login">เข้าสู่ระบบ</string>
+    <string name="password">รหัสผ่าน</string>
+    <string name="log_in">เข้าสู่ระบบ</string>
+    <string name="forgot_password_">ลืมรหัสผ่าน?</string>
+    <string name="don_t_have_an_account_sign_up_here">ยังไม่มีบัญชี? <font color="#2196F3">สมัครที่นี่.</font></string>
+    <string name="transaction">ธุรกรรม</string>
+    <string name="stats">สถิติ</string>
+    <string name="more">เพิ่มเติม</string>
+    <string name="data_not_available">ข้อมูลไม่พร้อมใช้งาน</string>
+    <string name="enter_passcode">กรอกรหัสผ่าน</string>
+    <string name="enter_4_digit_passcode">กรอกรหัสผ่าน 4 หลัก</string>
+    <string name="submit">ส่ง</string>
+    <string name="delete_passcode">ลบรหัสผ่าน</string>
+    <string name="set_password">ตั้งรหัสผ่าน</string>
+    <string name="delete_password">ลบรหัสผ่าน</string>
+    <string name="screen_lock_set_as_app_lock">ล็อคหน้าจอถูกตั้งเป็นล็อคแอป</string>
+    <string name="disable_app_lock">ปิดการล็อคแอป</string>
+    <string name="registraion">การลงทะเบียน</string>
+    <string name="send_otp">ส่ง OTP</string>
+    <string name="name">ชื่อ</string>
+    <string name="already_have_account_sign_in_here">มีบัญชีแล้ว? <font color="#2196F3">ลงชื่อเข้าใช้ที่นี่.</font></string>
+    <string name="title_">หัวข้อ :</string>
+    <string name="reminder_title">หัวข้อการเตือนความจำ</string>
+    <string name="description_">คำอธิบาย :</string>
+    <string name="reminder_content">เนื้อหาการเตือนความจำ</string>
+    <string name="pick_date">เลือกวันที่</string>
+    <string name="date">วันที่</string>
+    <string name="pick_time">เลือกเวลา</string>
+    <string name="time">เวลา</string>
+    <string name="set_reminder">ตั้งการเตือนความจำ</string>
+    <string name="enter_old_passcode">กรอกรหัสผ่านเดิม</string>
+    <string name="enter_new_passcode">กรอกรหัสผ่านใหม่</string>
+    <string name="reset_passcode">รีเซ็ตรหัสผ่าน</string>
+    <string name="set_passcode">ตั้งรหัสผ่าน</string>
+    <string name="search">ค้นหา</string>
+    <string name="search_notes_ntry">ค้นหาบันทึกโน้ต</string>
+    <string name="secure_expense">ป้องกันรายจ่าย</string>
+    <string name="from">จาก</string>
+    <string name="expense">รายจ่าย</string>
+    <string name="income_">รายได้</string>
+    <string name="expense_">รายจ่าย</string>
+    <string name="amount">จำนวน</string>
+    <string name="delete">ลบ</string>
+    <string name="categoy">หมวดหมู่</string>
+    <string name="no_internet">ไม่มีอินเทอร์เน็ต</string>
+    <string name="color_setting">การตั้งค่าสี</string>
+    <string name="nby_default_income_and_expense_color_is">โดยค่าเริ่มต้น สีของรายได้และรายจ่ายคือ:</string>
+    <string name="income_blue_n_expense_red">รายได้ :<font color="#2196F3"> น้ำเงิน</font>  \n รายจ่าย : <font color="#a12e30">แดง</font></string>
+    <string name="user_name">ชื่อผู้ใช้</string>
+    <string name="e_mail">อีเมล</string>
+    <string name="accounts">บัญชี</string>
+    <string name="no_data_available">ไม่มีข้อมูล</string>
+    <string name="_2024">2024</string>
+    <string name="settings">การตั้งค่า</string>
+    <string name="ads">โฆษณา</string>
+    <string name="configuation">การตั้งค่า</string>
+    <string name="calculator">เครื่องคิดเลข</string>
+    <string name="feedback">ความคิดเห็น</string>
+    <string name="help">ช่วยเหลือ</string>
+    <string name="share">แชร์</string>
+    <string name="logout">ออกจากระบบ</string>
+    <string name="mon">จันทร์</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">เนื้อหา</string>
+    <string name="_29">29</string>
+    <string name="fri">ศุกร์</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998</string>
+    <string name="bookmark">บุ๊คมาร์ค</string>
+    <string name="may">พฤษภาคม</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">หรือ</string>
+    <string name="transfer">โอน</string>
+    <string name="dollar">฿</string>
+    <string name="to">ไปยัง</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">หมายเหตุ: หากคุณต้องการรักษาความปลอดภัยข้อมูลของคุณ! เข้าสู่ระบบที่นี่</string>
+    <string name="sign_in">เข้าสู่ระบบ</string>
+    <string name="privacy_policy">นโยบายความเป็นส่วนตัว</string>
+    <string name="ads_free">เบื่อกับโฆษณาที่รบกวนการใช้งานแอปของคุณ? ลบโฆษณาด้วยการซื้อในแอปง่าย ๆ เพลิดเพลินกับประสบการณ์ที่ไม่ถูกรบกวนที่ออกแบบตามความต้องการของคุณ ให้ความสำคัญกับเป้าหมายของคุณและปลดล็อกศักยภาพเต็มรูปแบบของแอปด้วยการอัปเกรดไม่มีโฆษณา</string>
+    <string name="export_excel">ส่งออกเป็น Excel</string>
+    <string name="subuser">ผู้ใช้ย่อย</string>
+    <string name="remove_ads">การสมัครสมาชิก</string>
+    <string name="change_language">เปลี่ยนภาษา</string>
+    <string name="change_currency_">เปลี่ยนสกุลเงิน</string>
+    <string name="update_available">มีการอัปเดตใหม่</string>
+    <string name="update_note">มีเวอร์ชันใหม่ของแอปพลิเคชัน กรุณาอัปเดตเพื่อดำเนินการต่อ</string>
+    <string name="update_now">อัปเดตตอนนี้</string>
+    <string name="later">ภายหลัง</string>
+
+    <string name="daily">รายวัน</string>
+    <string name="calendar">ปฏิทิน</string>
+    <string name="monthly">รายเดือน</string>
+    <string name="note_">หมายเหตุ</string>
+
+    <string name="weekly_">รายสัปดาห์</string>
+    <string name="monthly_">รายเดือน</string>
+    <string name="anually_">รายปี</string>
+    <string name="period_">ระยะเวลา</string>
+    <string name="after_purchase_subscription_restart_app">หลังจากซื้อการสมัครสมาชิก กรุณารีสตาร์ทแอป</string>
+    <string name="annual">รายปี</string>
+    <string name="download_your_record_excel_sheet">ดาวน์โหลดแผ่นบันทึก Excel ของคุณ</string>
+    <string name="ads_free_use_application">ใช้งานแอปพลิเคชันโดยไม่มีโฆษณา</string>
+    <string name="you_can_use_unlimited_access">คุณสามารถใช้งานการเข้าถึงได้ไม่จำกัด</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">ปลดล็อกพลังทั้งหมดของเครื่องมือมือถือนี้และเพลิดเพลินกับประสบการณ์ดิจิทัลที่ไม่เคยมีมาก่อน!</string>
+    <string name="get_premium">รับพรีเมียม</string>
+    <string name="cancel_subscription">ยกเลิกการสมัครสมาชิก</string>
+    <string name="add_user">เพิ่มผู้ใช้</string>
+    <string name="start_date">วันที่เริ่มต้น:</string>
+    <string name="end_date">วันที่สิ้นสุด:</string>
+    <string name="delete_reminder">ลบการแจ้งเตือน</string>
+    <string name="note_otp_sent_on_your_email_id">หมายเหตุ: OTP ถูกส่งไปยังอีเมลของคุณ</string>
+    <string name="enter_otp">ป้อน OTP</string>
+    <string name="otp">OTP</string>
+    <string name="verify_otp">ยืนยัน OTP</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">การซื้อจะถูกนำไปใช้กับบัญชี Gmail ของคุณเมื่อยืนยัน\n\nการสมัครจะต่ออายุโดยอัตโนมัติ เว้นแต่จะยกเลิกภายใน 24 ชั่วโมงก่อนสิ้นสุดระยะเวลาปัจจุบัน คุณสามารถยกเลิกได้ตลอดเวลาในการตั้งค่าบัญชี Gmail ของคุณ ส่วนที่ไม่ได้ใช้งานของการทดลองใช้งานฟรีจะถูกริบหากคุณซื้อการสมัครใช้งาน</string>
+
+    <string-array name="spinner_items">
+        <item>รายสัปดาห์</item>
+        <item>รายเดือน</item>
+        <item>รายปี</item>
+        <item>ระยะเวลา</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "272319249359",
+    "project_id": "moneyexpensemanager",
+    "storage_bucket": "moneyexpensemanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272319249359:android:3eea3d01736f69eb94f0ba",
+        "android_client_info": {
+          "package_name": "com.jestgrove.voice"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "272319249359-di480a6nuagruk4bb6ff7h7q9net8enh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jestgrove.voice",
+            "certificate_hash": "3a0e313708f3701ec1e12064cb687d8988213d5e"
+          }
+        },
+        {
+          "client_id": "272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4PbntJxcmXJG5b1bsAi-1_A1_M3dZsKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

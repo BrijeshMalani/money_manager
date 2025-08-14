@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#ba0703</color>
+    <color name="purple_500">#050B4E</color>
+    <color name="purple_700">#FFFFFF</color>
+    <color name="teal_200">#ba0703</color>
+    <color name="teal_700">#ba0703</color>
+    <color name="black">#FF000000</color>
+    <color name="grey">#918E8E</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#a12e30</color>
+    <color name="themecolor">#a12e30</color>
+    <color name="lightthemecolor">#F3797B</color>
+    <color name="shadowthemecolor">#F8ADAE</color>
+    <color name="blue">#2196F3</color>
+    <color name="lightgrey">#E8E8E8</color>
+    <color name="offwhite">#F1F1F1</color>
+    <color name="transparant">#00FFFFFF</color>
+    <color name="caltext">#E9EFFB</color>
+    <color name="green">#4CAF50</color>
+
+    <color name="navyblue">#040C6C</color>
+    <color name="navybluelight">#242C8F</color>
+    <color name="colorPrimary">#050B4E</color>
+    <color name="colorPrimaryDark">#050B4E</color>
+    <color name="colorAccent">#050B4E</color>
+    <color name="selected_color">#a12e30</color>
+    <color name="unselected_color">#918E8E</color>
+
+    <color name="bg_alert_btn_1">#E8E8E8</color>
+    <color name="bg_alert_btn_2">#E8E8E8</color>
+
+    <color name="selectedTabColor">#a12e30</color>
+    <color name="unselectedTabColor">#757575</color>
+
+    <color name="calander_back">#BCBABA</color>
+
+    <color name="mainbg1">#FFFFFF</color>
+
+    <color name="textcolor">#000000</color>
+    <color name="lightwhite1">#F36C43</color>
+    <color name="app_theme_color_main">#1B4B44</color>
+</resources>

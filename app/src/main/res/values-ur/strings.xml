@@ -1,0 +1,307 @@
+<resources>
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">دوبارہ کوشش کریں</string>
+    <string name="alert_dialogue_success_login">آپ نے کامیابی کے ساتھ اپنے اکاؤنٹ میں لاگ ان کیا ہے!</string>
+    <string name="alert_dialogue_ok">ٹھیک ہے</string>
+    <string name="alert_dialogue_yes">ہاں</string>
+    <string name="alert_dialogue_no">نہیں</string>
+    <string name="alert_delete_category">زمرہ حذف کریں!</string>
+    <string name="alert_delete_account">اکاؤنٹ حذف کریں!</string>
+    <string name="alert_delete_transaction">لین دین حذف کریں!</string>
+    <string name="alert_bookmark_transaction">لین دین کو بک مارک کریں!</string>
+    <string name="alert_exit_dialog">کیا آپ واقعی باہر نکلنا چاہتے ہیں؟</string>
+    <string name="select_languages">زبان منتخب کریں</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">غلطی</string>
+    <string name="backspace">بیک اسپیس</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. ٹرانزیکشن شامل کریں</u></string>
+    <string name="help_desc1">      <b>1. "+" بٹن پر کلک کریں</b>\n
+        آپ کو اسکرین کے نیچے "+" کے نشان والا فلوٹنگ ایکشن بٹن (FAB) نظر آئے گا۔ نیا ٹرانزیکشن شامل کرنے کے لیے اس پر ٹیپ کریں۔\n
+        <b>2. ٹرانزیکشن کی قسم منتخب کریں</b>\n
+        منتخب کریں کہ آپ "آمدنی" یا "اخراجات" میں سے کیا شامل کرنا چاہتے ہیں۔\n
+        <b>3. ٹرانزیکشن کی تفصیلات درج کریں</b>\n
+        * رقم: ٹرانزیکشن کی رقم درج کریں۔ اس بات کو یقینی بنائیں کہ آپ نے ایک درست نمبر درج کیا ہے۔\n
+        * زمرہ: ایک زمرہ منتخب کریں (مثلاً کھانا، ٹرانسپورٹ، تنخواہ) جو اس ٹرانزیکشن کو بہتر طریقے سے بیان کرتا ہو۔\n
+        * تاریخ: ٹرانزیکشن کی تاریخ منتخب کریں۔ ڈیفالٹ طور پر آج کی تاریخ منتخب کی جائے گی، لیکن اگر ضروری ہو تو آپ اسے تبدیل کر سکتے ہیں۔\n
+        * نوٹس (اختیاری): وہ نوٹس شامل کریں جو آپ کو اس ٹرانزیکشن کا مقصد یاد رکھنے میں مدد دیں۔\n
+        <b>4. ٹرانزیکشن کو محفوظ کریں</b>\n
+        جب آپ تمام تفصیلات مکمل کرلیں تو "محفوظ کریں" یا "ٹرانزیکشن شامل کریں" بٹن پر ٹیپ کریں تاکہ یہ آپ کے ریکارڈز میں محفوظ ہو جائے۔</string>
+    <string name="help_t2"><u>2. تمام ٹرانزیکشنز دیکھیں</u></string>
+    <string name="help_desc2">آپ اپنی تمام ٹرانزیکشنز "ٹرانزیکشن" ٹیب میں دیکھ سکتے ہیں</string>
+    <string name="help_t3"><u>3. نوٹس شامل کریں اور منظم کریں</u></string>
+    <string name="help_desc3"><b>       1. ٹرانزیکشن میں نوٹ شامل کریں</b>\n
+        * قدم 1: رقم، زمرہ اور دیگر تفصیلات درج کرنے کے بعد "نوٹس" کا خانہ تلاش کریں (اختیاری)۔\n
+        * قدم 2: اس پر ٹیپ کریں اور کوئی بھی تفصیلات ٹائپ کریں جو آپ کو اس ٹرانزیکشن کے بارے میں یاد رکھنی ہوں، جیسے "دوستوں کے ساتھ کھانا" یا "پروجیکٹ مکمل ہونے پر بونس کی ادائیگی۔"\n
+        * قدم 3: مکمل ہونے کے بعد، آگے بڑھیں اور ٹرانزیکشن محفوظ کریں۔\n
+    <b>2. نوٹ دیکھیں یا ترمیم کریں</b>\n
+        * قدم 1: "ٹرانزیکشنز" ٹیب میں جائیں اور اس ٹرانزیکشن کو تلاش کریں جسے آپ جائزہ لینا چاہتے ہیں۔\n
+        * قدم 2: ٹرانزیکشن کو کھولنے کے لیے اس پر ٹیپ کریں۔\n
+        * قدم 3: "نوٹس" سیکشن میں سکرول کریں تاکہ آپ کے شامل کردہ نوٹ کو دیکھ سکیں۔\n
+        * قدم 4: اگر آپ اسے ترمیم کرنا چاہتے ہیں، تو بس نوٹ پر کلک کریں، ضروری تبدیلیاں کریں، اور اسے محفوظ کریں۔\n
+    <b>3. نوٹ حذف کریں</b>\n
+        * قدم 1: اپنی ٹرانزیکشن کی تفصیلات کھولنے کے لیے تاریخوں میں سے کسی بھی ٹرانزیکشن پر ٹیپ کریں۔\n
+        * قدم 2: "نوٹس" خانہ پر ٹیپ کریں، تحریر کو مٹا دیں، اور پھر ٹرانزیکشن محفوظ کریں۔ نوٹ حذف ہو جائے گا۔</string>
+    <string name="help_t4"><u>4. زمرے کے لحاظ سے گراف کے ساتھ ٹرانزیکشن دیکھیں</u></string>
+    <string name="help_desc4"><b>       1. اسٹٹس سیکشن کھولیں</b>\n
+        * قدم 1: "منی ایکسپنس اور بجٹ مینیجر" ایپ کو کھولیں اور مین ڈیش بورڈ سے "اسٹٹس" سیکشن میں جائیں۔\n
+        * قدم 2: اس سیکشن میں آپ کو مختلف رپورٹس ملیں گی جو آپ کی مالی سرگرمیوں کو تفصیل سے ظاہر کرتی ہیں۔\n
+    <b>2. آمدنی اور اخراجات کا گراف</b>\n
+        * آمدنی کو ایک رنگ (مثلاً سبز) میں دکھایا جائے گا، جو ہر زمرے میں آپ کی کمائی کو ظاہر کرتا ہے۔\n
+        * اخراجات کو دوسرے رنگ (مثلاً سرخ) میں دکھایا جائے گا، جو ہر زمرے میں آپ کے اخراجات کو ظاہر کرتا ہے۔\n</string>
+    <string name="help_t5"><u>5. ادائیگی کے طریقے کے لحاظ سے ٹرانزیکشنز دیکھیں</u></string>
+    <string name="help_desc5">
+    <b>1. ادائیگی کے طریقے کے مطابق فلٹر کریں</b>\n
+        * قدم 1: "منی ایکسپنس اور بجٹ مینیجر" ایپ کو کھولیں اور مین ڈیش بورڈ سے "اکاؤنٹس" سیکشن میں جائیں۔\n
+        * قدم 2: اس سیکشن میں آپ کو مختلف رپورٹس ملیں گی جو آپ کی مالی سرگرمیوں کو تفصیل سے ظاہر کرتی ہیں۔\n
+    <b>2. فلٹر شدہ ٹرانزیکشنز کا جائزہ لیں</b>\n
+        * اب آپ کو منتخب کردہ ادائیگی کے طریقے سے کی گئی تمام ٹرانزیکشنز کی فہرست نظر آئے گی۔\n
+        * ہر ٹرانزیکشن کے لیے آپ تفصیلات دیکھ سکتے ہیں جیسے:\n
+        * رقم\n
+        * تاریخ اور وقت\n
+        * زمرہ\n
+        * ٹرانزیکشن کی قسم (آمدنی یا اخراجات)\n
+        * نوٹس (اگر شامل کیے گئے ہوں)\n
+    <b>3. ادائیگی کے طریقے کے لحاظ سے اپنے اخراجات اور آمدنی کا تجزیہ کریں</b>\n
+        * اس خصوصیت کو استعمال کریں تاکہ یہ جان سکیں کہ آپ مختلف ادائیگی کے طریقوں سے کتنی رقم خرچ یا کماتے ہیں۔\n
+        * آپ یہ بھی دیکھ سکتے ہیں کہ آپ کون سے ادائیگی کے طریقے کو اپنے مالی لین دین کے لیے سب سے زیادہ استعمال کرتے ہیں۔\n</string>
+    <string name="help_t6"><u>6. سیکیورٹی کے لیے موبائل اسکرین لاک اور ایپ لاک سیٹ کریں</u></string>
+    <string name="help_desc6">
+    <b>1. موبائل اسکرین لاک سیٹ کریں (فون سیٹنگز)</b>\n
+        * قدم 1: "مزید" ٹیب کو کھولیں اور پاس کوڈ مینو منتخب کریں\n
+        * قدم 2: سیکیورٹی یا لاک اسکرین سیکشن میں جائیں (یہ آپ کے ڈیوائس پر مختلف ہو سکتا ہے)۔\n
+        * قدم 3: اپنے پسندیدہ اسکرین لاک طریقے کا انتخاب کریں: پیٹرن، پن، پاس ورڈ، یا فنگر پرنٹ (اگر آپ کے ڈیوائس میں یہ سہولت ہو)۔\n
+    <b>2. "منی ایکسپنس اور بجٹ مینیجر" ایپ کے لیے ایپ لاک فعال کریں</b>\n
+        * قدم 1: "مزید" ٹیب کو کھولیں اور پاس کوڈ مینو منتخب کریں\n
+        * قدم 2: نیا پاس ورڈ سیٹ کریں، نیا پاس ورڈ ری سیٹ کریں، پاس ورڈ حذف کریں اور موبائل اسکرین لاک کو پاس ورڈ کے طور پر سیٹ کریں\n
+        * قدم 3: اپنے پسندیدہ ایپ لاک طریقے کا انتخاب کریں:\n
+            * پن: ایپ تک رسائی کے لیے 4 عددی کوڈ۔\n
+            * پیٹرن: کھولنے کے لیے پیٹرن ڈرا کریں۔\n
+            * فنگر پرنٹ/فیس انلاک: تیز اور محفوظ رسائی کے لیے آپ کے بایومیٹرک ڈیٹا کا استعمال کریں (صرف اس صورت میں دستیاب ہے جب آپ کے ڈیوائس میں یہ سہولت ہو)۔\n
+    <b>4. زیادہ سے زیادہ سیکیورٹی کو یقینی بنائیں</b>\n
+        * اپنے ڈیوائس اسکرین لاک اور "منی ایکسپنس اور بجٹ مینیجر" ایپ میں ایپ لاک دونوں استعمال کریں۔\n
+        * تیز اور محفوظ رسائی کے لیے بایومیٹرک تصدیق کو فعال کریں۔\n</string>
+    <string name="help_t7"><u>7. "منی ایکسپنس اور بجٹ مینیجر" ایپ میں یاد دہانی سیٹ کریں</u></string>
+    <string name="help_desc7">
+        <b>1. یاد دہانی سیکشن کھولیں</b>\n
+        * قدم 1: "منی ایکسپنس اور بجٹ مینیجر" ایپ کو کھولیں اور مین مینو یا سیٹنگز سے "یاد دہانیاں" سیکشن میں جائیں۔\n
+        * قدم 2: نیا یاد دہانی بنانے کے لیے "یاد دہانی شامل کریں" پر ٹیپ کریں۔\n
+        <b>2. تاریخ اور وقت سیٹ کریں</b>\n
+        * قدم 1: وہ تاریخ منتخب کریں جب یاد دہانی کو فعال ہونا چاہیے۔ آپ آج، کل، یا کوئی مستقبل کی تاریخ منتخب کر سکتے ہیں۔\n
+        * قدم 2: یاد دہانی کی اطلاع کے لیے وقت سیٹ کریں۔ یہ اس بات کو یقینی بناتا ہے کہ آپ کو اس وقت اطلاع ملے جو آپ کے لیے بہترین ہو، چاہے صبح، دوپہر یا شام۔\n
+        <b>3. نوٹس شامل کریں (اختیاری)</b>\n
+        * قدم 1: اگر ضروری ہو تو اضافی تفصیلات کے لیے نوٹس شامل کریں۔ مثلاً "اکتوبر کے لیے کرایہ کی ادائیگی" یا "بجلی کے بل کی ادائیگی۔"\n
+        <b>4. یاد دہانی کو محفوظ کریں</b>\n
+        * قدم 1: تمام تفصیلات درج کرنے کے بعد، "محفوظ کریں" یا "یاد دہانی سیٹ کریں" بٹن پر ٹیپ کریں۔\n
+        * قدم 2: یاد دہانی اب آپ کی فہرست میں شامل ہو جائے گی، اور آپ کو متعین وقت پر ایک اطلاع ملے گی۔\n</string>
+    <string name="help_t8"><u>8. "منی ایکسپنس اور بجٹ مینیجر" ایپ میں کیلکولیٹر استعمال کریں</u></string>
+    <string name="help_desc8">
+        <b>1. کیلکولیٹر کھولیں</b>\n
+        * قدم 1: "منی ایکسپنس اور بجٹ مینیجر" ایپ کو کھولیں اور "کیلکولیٹر" سیکشن میں جائیں، جو عموماً مین مینو سے یا ٹرانزیکشن انٹری اسکرین پر فلوٹنگ ایکشن بٹن کے ذریعے قابل رسائی ہوتا ہے۔\n
+        * قدم 2: کیلکولیٹر کھل جائے گا، اور آپ نمبر داخل کرنے کے لیے تیار ہوں گے۔\n</string>
+    <string name="todo">کام کرنا ہے</string>
+    <string name="income">آمدنی</string>
+    <string name="_00">00</string>
+    <string name="expenses">اخراجات</string>
+    <string name="total">مجموعی</string>
+    <string name="add_account">اکاؤنٹ شامل کریں</string>
+    <string name="edit_account">اکاؤنٹ ترمیم کریں</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="account">اکاؤنٹ</string>
+    <string name="note">نوٹ</string>
+    <string name="select_date">تاریخ منتخب کریں</string>
+    <string name="select_time">وقت منتخب کریں</string>
+    <string name="title">عنوان</string>
+    <string name="description">تفصیل</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">زمرہ شامل کریں</string>
+    <string name="edit_category">زمرہ ترمیم کریں</string>
+    <string name="category">زمرہ</string>
+    <string name="configuration">ترتیبات</string>
+    <string name="income_category_setting">آمدنی زمرہ کی ترتیبات</string>
+    <string name="expense_category_setting">اخراجات زمرہ کی ترتیبات</string>
+    <string name="income_expense_color">آمدنی اخراجات کا رنگ</string>
+    <string name="passcode">پاس کوڈ</string>
+    <string name="reminder">یاد دہانی</string>
+    <string name="we_value_your_feedback">ہم آپ کے تاثرات کی قدر کرتے ہیں!</string>
+    <string name="send_feedback_via_email">ای میل کے ذریعے تاثرات بھیجیں</string>
+    <string name="leave_a_review_on_play_store">پلے اسٹور پر جائزہ چھوڑیں</string>
+    <string name="fill_out_feedback_form">فیڈبیک فارم پُر کریں</string>
+    <string name="forgot_password">پاسورڈ بھول گئے</string>
+    <string name="email">ای میل</string>
+    <string name="reset_password">پاسورڈ دوبارہ ترتیب دیں</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">نوٹ: ہم پاسورڈ ری سیٹ کے لیے آپ کے میل پر لنک بھیجیں گے</string>
+    <string name="daily_manager_help_center">منی اخراجات اور بجٹ مینیجر ہیلپ سینٹر</string>
+    <string name="login">لاگ ان</string>
+    <string name="password">پاسورڈ</string>
+    <string name="log_in">لاگ ان کریں</string>
+    <string name="forgot_password_">پاسورڈ بھول گئے؟</string>
+    <string name="don_t_have_an_account_sign_up_here">کیا آپ کا اکاؤنٹ نہیں ہے؟ <font color="#2196F3">یہاں سائن اپ کریں۔</font></string>
+    <string name="transaction">لین دین</string>
+    <string name="stats">اسٹیٹس</string>
+    <string name="more">مزید</string>
+    <string name="data_not_available">ڈیٹا دستیاب نہیں</string>
+    <string name="enter_passcode">پاس کوڈ درج کریں</string>
+    <string name="enter_4_digit_passcode">4 ہندسوں کا پاس کوڈ درج کریں</string>
+    <string name="submit">جمع کرائیں</string>
+    <string name="delete_passcode">پاس کوڈ حذف کریں</string>
+    <string name="set_password">پاسورڈ سیٹ کریں</string>
+    <string name="delete_password">پاسورڈ حذف کریں</string>
+    <string name="screen_lock_set_as_app_lock">اسکرین لاک کو ایپ لاک کے طور پر سیٹ کریں</string>
+    <string name="disable_app_lock">ایپ لاک کو غیر فعال کریں</string>
+    <string name="registraion">رجسٹریشن</string>
+    <string name="send_otp">OTP بھیجیں</string>
+    <string name="name">نام</string>
+    <string name="already_have_account_sign_in_here">کیا آپ کا اکاؤنٹ ہے؟ <font color="#2196F3">یہاں سائن ان کریں۔</font></string>
+    <string name="title_">عنوان :</string>
+    <string name="reminder_title">یاد دہانی کا عنوان</string>
+    <string name="description_">تفصیل :</string>
+    <string name="reminder_content">یاد دہانی کا مواد</string>
+    <string name="pick_date">تاریخ منتخب کریں</string>
+    <string name="date">تاریخ</string>
+    <string name="pick_time">وقت منتخب کریں</string>
+    <string name="time">وقت</string>
+    <string name="set_reminder">یاد دہانی سیٹ کریں</string>
+    <string name="enter_old_passcode">پرانا پاس کوڈ درج کریں</string>
+    <string name="enter_new_passcode">نیا پاس کوڈ درج کریں</string>
+    <string name="reset_passcode">پاس کوڈ دوبارہ ترتیب دیں</string>
+    <string name="set_passcode">پاسکوڈ سیٹ کریں</string>
+    <string name="search">تلاش کریں</string>
+    <string name="search_notes_ntry">نوٹس کی تلاش کریں</string>
+    <string name="secure_expense">محفوظ خرچ</string>
+    <string name="from">سے</string>
+    <string name="expense">اخراجات</string>
+    <string name="income_">آمدنی</string>
+    <string name="expense_">خرچ</string>
+    <string name="amount">رقم</string>
+    <string name="delete">حذف کریں</string>
+    <string name="categoy">زمرہ</string>
+    <string name="no_internet">انٹرنیٹ نہیں ہے</string>
+    <string name="color_setting">رنگ کی ترتیبات</string>
+    <string name="nby_default_income_and_expense_color_is">\nپہلے سے طے شدہ آمدنی اور اخراجات کا رنگ ہے:</string>
+    <string name="income_blue_n_expense_red"> آمدنی :<font color="#2196F3"> نیلا</font>  \n اخراجات : <font color="#a12e30">سرخ</font></string>
+    <string name="user_name">صارف کا نام</string>
+    <string name="e_mail">ای میل</string>
+    <string name="accounts">اکاؤنٹس</string>
+    <string name="no_data_available">کوئی ڈیٹا دستیاب نہیں</string>
+    <string name="_2024">2024</string>
+    <string name="settings">ترتیبات</string>
+    <string name="ads">اشتہارات</string>
+    <string name="configuation">تشکیل</string>
+    <string name="calculator">کیلکولیٹر</string>
+    <string name="feedback">تاثرات</string>
+    <string name="help">مدد</string>
+    <string name="share">شیئر کریں</string>
+    <string name="logout">لاگ آؤٹ</string>
+    <string name="mon">پیر</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">مواد</string>
+    <string name="_29">29</string>
+    <string name="fri">جمعہ</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998</string>
+    <string name="bookmark">بک مارک</string>
+    <string name="may">مئی</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">یا</string>
+    <string name="transfer">منتقلی</string>
+    <string name="dollar">$</string>
+    <string name="to">کو</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">نوٹ: اگر آپ اپنے ڈیٹا کو محفوظ کرنا چاہتے ہیں! یہاں سائن ان کریں</string>
+    <string name="sign_in">سائن ان کریں</string>
+    <string name="privacy_policy">پرائیویسی پالیسی</string>
+    <string name="ads_free">کیا آپ پریشان کن اشتہارات سے تھک چکے ہیں جو آپ کی ایپ کے تجربے میں مداخلت کرتے ہیں؟ ایک سادہ ان ایپ خریداری کے ساتھ اشتہارات کو ہٹائیں۔ ایک بے رکاوٹ، تسلسل سے بھرپور تجربہ حاصل کریں جو آپ کی ضروریات کے مطابق ہو۔ اپنے مقصد کو ترجیح دیں اور ایپ کی مکمل صلاحیت کو اشتہارات سے پاک اپ گریڈ کے ساتھ ان لاک کریں۔</string>
+    <string name="export_excel">ایکسپورٹ ایکسل</string>
+    <string name="subuser">سب یوزر</string>
+    <string name="remove_ads">سبسکرپشن</string>
+    <string name="change_language">زبان تبدیل کریں</string>
+    <string name="change_currency_">کرنسی تبدیل کریں</string>
+    <string name="update_available">اپ ڈیٹ دستیاب ہے</string>
+    <string name="update_note">ایپ کا نیا ورژن دستیاب ہے۔ براہ کرم جاری رکھنے کے لئے اپ ڈیٹ کریں۔</string>
+    <string name="update_now">ابھی اپ ڈیٹ کریں</string>
+    <string name="later">بعد میں</string>
+
+    <string name="daily">روزانہ</string>
+    <string name="calendar">کیلنڈر</string>
+    <string name="monthly">ماہانہ</string>
+    <string name="note_">نوٹ</string>
+
+    <string name="weekly_">ہفتہ وار</string>
+    <string name="monthly_">ماہانہ</string>
+    <string name="anually_">سالانہ</string>
+    <string name="period_">مدت</string>
+    <string name="after_purchase_subscription_restart_app">خریداری کے بعد سبسکرپشن ایپ کو دوبارہ شروع کریں</string>
+    <string name="annual">سالانہ</string>
+    <string name="download_your_record_excel_sheet">اپنی ریکارڈ ایکسل شیٹ ڈاؤن لوڈ کریں</string>
+    <string name="ads_free_use_application">ایپ کو اشتہارات سے پاک استعمال کریں</string>
+    <string name="you_can_use_unlimited_access">آپ لامحدود رسائی کا استعمال کرسکتے ہیں</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">اس موبائل ٹول کی تمام طاقت کو انلاک کریں اور پہلے سے بہتر ڈیجیٹل تجربے کا لطف اٹھائیں!</string>
+    <string name="get_premium">پریمیم حاصل کریں</string>
+    <string name="cancel_subscription">سبسکرپشن منسوخ کریں</string>
+    <string name="add_user">صارف شامل کریں</string>
+    <string name="start_date">شروع ہونے کی تاریخ:</string>
+    <string name="end_date">اختتامی تاریخ:</string>
+    <string name="delete_reminder">یاد دہانی حذف کریں</string>
+    <string name="note_otp_sent_on_your_email_id">نوٹ: او ٹی پی آپ کے ای میل پر بھیجا گیا ہے</string>
+    <string name="enter_otp">او ٹی پی درج کریں</string>
+    <string name="otp">او ٹی پی</string>
+    <string name="verify_otp">او ٹی پی کی تصدیق کریں</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">خریداری کی تصدیق پر آپ کے جی میل اکاؤنٹ پر لاگو ہوگی۔\n\nسبسکرپشنز خود بخود تجدید ہوجائیں گی جب تک کہ موجودہ مدت کے اختتام سے 24 گھنٹے پہلے منسوخ نہ کی جائیں۔ آپ کسی بھی وقت اپنے جی میل اکاؤنٹ کی سیٹنگ میں جا کر منسوخ کر سکتے ہیں۔ اگر آپ سبسکرپشن خریدتے ہیں، تو مفت ٹرائل کی کوئی بھی غیر استعمال شدہ مدت ضائع ہو جائے گی۔</string>
+
+    <string-array name="spinner_items">
+        <item>ہفتہ وار</item>
+        <item>ماہانہ</item>
+        <item>سالانہ</item>
+        <item>مدت</item>
+    </string-array>
+</resources>

@@ -1,0 +1,307 @@
+<resources>
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">Retry</string>
+    <string name="alert_dialogue_success_login">Sie haben sich erfolgreich in Ihrem Konto angemeldet!</string>
+    <string name="alert_dialogue_ok">OK</string>
+    <string name="alert_dialogue_yes">Ja</string>
+    <string name="alert_dialogue_no">Nein</string>
+    <string name="alert_delete_category">Kategorie löschen!</string>
+    <string name="alert_delete_account">Konto löschen!</string>
+    <string name="alert_delete_transaction">Transaktion löschen!</string>
+    <string name="alert_bookmark_transaction">Transaktion als Lesezeichen speichern!</string>
+    <string name="alert_exit_dialog">Sind Sie sicher, dass Sie beenden möchten?</string>
+    <string name="select_languages">Sprachen auswählen</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">Fehler</string>
+    <string name="backspace">Rücktaste</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. Transaktion hinzufügen</u></string>
+    <string name="help_desc1"><b>1. Klicken Sie auf die "+" Schaltfläche</b>\n
+    Sie sehen einen schwebenden Aktionsbutton (FAB) mit einem "+"-Zeichen am unteren Bildschirmrand. Tippen Sie darauf, um eine neue Transaktion hinzuzufügen.\n
+    <b>2. Wählen Sie den Transaktionstyp</b>\n
+    Wählen Sie, ob Sie "Einkommen" oder "Ausgabe" hinzufügen möchten, indem Sie die entsprechende Option auswählen.\n
+    <b>3. Geben Sie die Transaktionsdetails ein</b>\n
+    * Betrag: Geben Sie den Transaktionsbetrag ein. Stellen Sie sicher, dass Sie eine gültige Zahl eingeben.\n
+    * Kategorie: Wählen Sie eine Kategorie (z. B. Essen, Transport, Gehalt), die die Transaktion am besten beschreibt.\n
+    * Datum: Wählen Sie das Transaktionsdatum. Standardmäßig wird das heutige Datum ausgewählt, aber Sie können es bei Bedarf ändern.\n
+    * Notizen (optional): Fügen Sie Notizen hinzu, die Ihnen helfen könnten, den Zweck dieser Transaktion zu merken.\n
+    <b>4. Speichern Sie die Transaktion</b>\n
+    Nachdem Sie alle Details ausgefüllt haben, tippen Sie auf die Schaltfläche "Speichern" oder "Transaktion hinzufügen", um sie zu Ihren Aufzeichnungen hinzuzufügen.</string>
+    <string name="help_t2"><u>2. Alle Transaktionen anzeigen</u></string>
+    <string name="help_desc2">Sie können alle Ihre Transaktionen im Transaktions-Tab sehen</string>
+    <string name="help_t3"><u>3. Notizen hinzufügen und verwalten</u></string>
+    <string name="help_desc3"><b>1. Fügen Sie eine Notiz zu einer Transaktion hinzu</b>\n
+    * Schritt 1: Nachdem Sie den Betrag, die Kategorie und andere Details eingegeben haben, finden Sie das Feld "Notizen" (optional).\n
+    * Schritt 2: Tippen Sie auf das Feld und geben Sie alle Details ein, die Sie sich zu dieser Transaktion merken möchten, wie "Abendessen mit Freunden" oder "Bonuszahlung für Projektabschluss".\n
+    * Schritt 3: Nachdem Sie fertig sind, fahren Sie fort und speichern Sie die Transaktion.\n
+<b>2. Eine Notiz anzeigen oder bearbeiten</b>\n
+    * Schritt 1: Gehen Sie zum Tab "Transaktionen" und finden Sie die Transaktion, die Sie überprüfen möchten.\n
+    * Schritt 2: Tippen Sie auf die Transaktion, um ihre Details zu öffnen.\n
+    * Schritt 3: Scrollen Sie zum Abschnitt "Notizen", um die hinzugefügte Notiz zu sehen.\n
+    * Schritt 4: Wenn Sie sie bearbeiten möchten, klicken Sie einfach auf die Notiz, nehmen Sie die notwendigen Änderungen vor und speichern Sie sie.\n
+<b>3. Eine Notiz löschen</b>\n
+    * Schritt 1: Öffnen Sie die Transaktionsdetails, indem Sie auf die Transaktion in Ihrer Historie tippen.\n
+    * Schritt 2: Tippen Sie auf das Feld "Notizen", löschen Sie den Text und speichern Sie dann die Transaktion. Die Notiz wird entfernt.</string>
+    <string name="help_t4"><u>4. Transaktionen nach Kategorien mit Diagrammen anzeigen</u></string>
+    <string name="help_desc4"><b>1. Öffnen Sie den Statistiken-Abschnitt</b>\n
+    * Schritt 1: Starten Sie die Money Expense &amp; Budget Manager-App und navigieren Sie zum Abschnitt "Statistiken" vom Haupt-Dashboard.\n
+    * Schritt 2: In diesem Abschnitt finden Sie verschiedene Berichte, die Ihre finanziellen Aktivitäten aufschlüsseln.\n
+<b>2. Einkommens- und Ausgabendiagramm</b>\n
+    * Einkommen wird in einer Farbe (z. B. grün) dargestellt, die zeigt, wie viel Sie in jeder Kategorie verdient haben.\n
+    * Ausgaben werden in einer anderen Farbe (z. B. rot) dargestellt, die zeigt, wie viel Sie in jeder Kategorie ausgegeben haben.\n</string>
+    <string name="help_t5"><u>5. Transaktionen nach Zahlungsmethode anzeigen</u></string>
+    <string name="help_desc5">
+        <b>1. Nach Zahlungsmethode filtern</b>\n
+    * Schritt 1: Starten Sie die Money Expense &amp; Budget Manager-App und navigieren Sie zum Abschnitt "Konten" vom Haupt-Dashboard.\n
+    * Schritt 2: In diesem Abschnitt finden Sie verschiedene Berichte, die Ihre finanziellen Aktivitäten aufschlüsseln.\n
+<b>2. Überprüfen Sie die gefilterten Transaktionen</b>\n
+    * Sie sehen nun eine Liste aller Transaktionen, die mit der ausgewählten Zahlungsmethode durchgeführt wurden.\n
+    * Für jede Transaktion können Sie Details wie:\n
+    * Betrag\n
+    * Datum und Uhrzeit\n
+    * Kategorie\n
+    * Transaktionstyp (Einkommen oder Ausgabe)\n
+    * Notizen (falls hinzugefügt)\n
+<b>3. Analysieren Sie Ihre Ausgaben und Einnahmen nach Zahlungsmethode</b>\n
+    * Nutzen Sie diese Funktion, um zu analysieren, wie viel Sie mit verschiedenen Zahlungsmethoden ausgeben oder verdienen.\n
+    * Sie erhalten auch ein klareres Bild davon, welche Zahlungsmethode Sie am häufigsten für Ihre finanziellen Transaktionen verwenden.\n</string>
+    <string name="help_t6"><u>6. Mobilen Bildschirm- und App-Sperre zur Sicherheit einrichten</u></string>
+    <string name="help_desc6">
+        <b>1. Bildschirm-Sperre auf dem Mobilgerät einrichten (Telefon-Einstellungen)</b>\n
+    * Schritt 1: Öffnen Sie den "Mehr"-Tab und wählen Sie das Passcode-Menü\n
+    * Schritt 2: Navigieren Sie zum Abschnitt "Sicherheit" oder "Bildschirm sperren" (dies kann je nach Gerät variieren).\n
+    * Schritt 3: Wählen Sie Ihre bevorzugte Bildschirm-Sperrmethode: Muster, PIN, Passwort oder Fingerabdruck (wenn Ihr Gerät dies unterstützt).\n
+<b>2. Aktivieren Sie die App-Sperre für die Money Expense &amp; Budget Manager App</b>\n
+    * Schritt 1: Öffnen Sie den "Mehr"-Tab und wählen Sie das Passcode-Menü\n
+    * Schritt 2: Setzen Sie ein neues Passwort, setzen Sie ein neues Passwort zurück, löschen Sie das Passwort und setzen Sie die mobile Bildschirm-Sperre als Passwort\n
+    * Schritt 3: Wählen Sie Ihre bevorzugte App-Sperrmethode:\n
+        * PIN: Ein 4-stelliger Code zum Zugriff auf die App.\n
+        * Muster: Zeichnen Sie ein Muster, um es zu entsperren.\n
+        * Fingerabdruck/Face Unlock: Verwenden Sie Ihre biometrischen Daten für schnelleren, sicheren Zugriff (nur verfügbar, wenn Ihr Gerät dies unterstützt).\n
+<b>4. Maximale Sicherheit gewährleisten</b>\n
+    * Verwenden Sie sowohl die Bildschirm-Sperre Ihres Geräts als auch die App-Sperre in der Money Expense &amp; Budget Manager-App.\n
+    * Aktivieren Sie die biometrische Authentifizierung für schnelleren und sichereren Zugriff.\n</string>
+    <string name="help_t7"><u>7. Erinnerungen in der Money Expense &amp; Budget Manager App einstellen</u></string>
+    <string name="help_desc7">
+        <b>1. Öffnen Sie den Erinnerungsbereich</b>\n
+    * Schritt 1: Starten Sie die Money Expense &amp; Budget Manager-App und navigieren Sie zum Bereich "Erinnerungen" im Hauptmenü oder in den Einstellungen.\n
+    * Schritt 2: Tippen Sie auf "Erinnerung hinzufügen", um eine neue zu erstellen.\n
+<b>2. Datum und Uhrzeit festlegen</b>\n
+    * Schritt 1: Wählen Sie das Datum, an dem die Erinnerung ausgelöst werden soll. Sie können heute, morgen oder ein zukünftiges Datum wählen.\n
+    * Schritt 2: Legen Sie die Uhrzeit für die Erinnerung fest. Dadurch wird sichergestellt, dass Sie zur besten Zeit benachrichtigt werden, ob morgens, nachmittags oder abends.\n
+<b>3. Notizen hinzufügen (optional)</b>\n
+    * Schritt 1: Sie können Notizen für zusätzliche Details hinzufügen, falls erforderlich. Zum Beispiel "Mietzahlung für Oktober" oder "Stromrechnung bezahlen".\n
+<b>4. Erinnerung speichern</b>\n
+    * Schritt 1: Nachdem Sie alle Details eingegeben haben, tippen Sie auf die Schaltfläche "Speichern" oder "Erinnerung einstellen".\n
+    * Schritt 2: Die Erinnerung wird nun Ihrer Liste hinzugefügt, und Sie erhalten eine Benachrichtigung zur festgelegten Zeit.\n</string>
+    <string name="help_t8"><u>8. Verwenden des Rechners in der Money Expense &amp; Budget Manager App</u></string>
+    <string name="help_desc8">
+        <b>1. Rechner öffnen</b>\n
+    * Schritt 1: Starten Sie die Money Expense &amp; Budget Manager-App und navigieren Sie zum Abschnitt "Rechner", der normalerweise über das Hauptmenü oder über eine schwebende Aktionsschaltfläche auf dem Transaktionsbildschirm zugänglich ist.\n
+    * Schritt 2: Der Rechner wird geöffnet und ist bereit, Zahlen einzugeben.\n</string>
+    <string name="todo">ZU TUN</string>
+    <string name="income">EINKOMMEN</string>
+    <string name="_00">00</string>
+    <string name="expenses">AUSGABEN</string>
+    <string name="total">GESAMT</string>
+    <string name="add_account">Konto hinzufügen</string>
+    <string name="edit_account">Konto bearbeiten</string>
+    <string name="save">Speichern</string>
+    <string name="account">Konto</string>
+    <string name="note">Notiz</string>
+    <string name="select_date">Datum auswählen</string>
+    <string name="select_time">Zeit auswählen</string>
+    <string name="title">Titel</string>
+    <string name="description">Beschreibung</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">Kategorie hinzufügen</string>
+    <string name="edit_category">Kategorie bearbeiten</string>
+    <string name="category">Kategorie</string>
+    <string name="configuration">Konfiguration</string>
+    <string name="income_category_setting">Einkommen Kategorie Einstellungen</string>
+    <string name="expense_category_setting">Ausgaben Kategorie Einstellungen</string>
+    <string name="income_expense_color">Einkommen Ausgaben Farbe</string>
+    <string name="passcode">Passcode</string>
+    <string name="reminder">Erinnerung</string>
+    <string name="we_value_your_feedback">Wir schätzen Ihr Feedback!</string>
+    <string name="send_feedback_via_email">Feedback per E-Mail senden</string>
+    <string name="leave_a_review_on_play_store">Bewertung im Play Store hinterlassen</string>
+    <string name="fill_out_feedback_form">Feedback-Formular ausfüllen</string>
+    <string name="forgot_password">Passwort vergessen</string>
+    <string name="email">E-Mail</string>
+    <string name="reset_password">Passwort zurücksetzen</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">Hinweis: Wir senden Ihnen einen Link zum Zurücksetzen des Passworts an Ihre E-Mail</string>
+    <string name="daily_manager_help_center">Hilfezentrum für das Money Expense &amp; Budget Manager</string>
+    <string name="login">Login</string>
+    <string name="password">Passwort</string>
+    <string name="log_in">ANMELDEN</string>
+    <string name="forgot_password_">Passwort vergessen?</string>
+    <string name="don_t_have_an_account_sign_up_here">Haben Sie noch kein Konto? <font color="#2196F3">Melden Sie sich hier an.</font></string>
+    <string name="transaction">Transaktion</string>
+    <string name="stats">Statistiken</string>
+    <string name="more">Mehr</string>
+    <string name="data_not_available">Daten nicht verfügbar</string>
+    <string name="enter_passcode">Passcode eingeben</string>
+    <string name="enter_4_digit_passcode">Geben Sie den 4-stelligen Passcode ein</string>
+    <string name="submit">Absenden</string>
+    <string name="delete_passcode">Passcode löschen</string>
+    <string name="set_password">Passwort festlegen</string>
+    <string name="delete_password">Passwort löschen</string>
+    <string name="screen_lock_set_as_app_lock">Bildschirm sperre als App-Sperre festgelegt</string>
+    <string name="disable_app_lock">App-Sperre deaktivieren</string>
+    <string name="registraion">Registrierung</string>
+    <string name="send_otp">OTP senden</string>
+    <string name="name">Name</string>
+    <string name="already_have_account_sign_in_here">Haben Sie bereits ein Konto? <font color="#2196F3">Melden Sie sich hier an.</font></string>
+    <string name="title_">Titel :</string>
+    <string name="reminder_title">Erinnerungstitel</string>
+    <string name="description_">Beschreibung :</string>
+    <string name="reminder_content">Erinnerungsinhalt</string>
+    <string name="pick_date">Datum auswählen</string>
+    <string name="date">Datum</string>
+    <string name="pick_time">Zeit auswählen</string>
+    <string name="time">Zeit</string>
+    <string name="set_reminder">Erinnerung einstellen</string>
+    <string name="enter_old_passcode">Geben Sie den alten Passcode ein</string>
+    <string name="enter_new_passcode">Geben Sie den neuen Passcode ein</string>
+    <string name="reset_passcode">Passcode zurücksetzen</string>
+    <string name="set_passcode">Code festlegen</string>
+    <string name="search">Suchen</string>
+    <string name="search_notes_ntry">Notizen Eintrag suchen</string>
+    <string name="secure_expense">Ausgabe sichern</string>
+    <string name="from">Von</string>
+    <string name="expense">Ausgabe</string>
+    <string name="income_">Einkommen</string>
+    <string name="expense_">Ausgabe</string>
+    <string name="amount">Betrag</string>
+    <string name="delete">Löschen</string>
+    <string name="categoy">Kategorie</string>
+    <string name="no_internet">KEIN INTERNET</string>
+    <string name="color_setting">Farbeneinstellungen</string>
+    <string name="nby_default_income_and_expense_color_is">\nStandardmäßig ist die Einkommens- und Ausgabefarbe:</string>
+    <string name="income_blue_n_expense_red">Einkommen: <font color="#2196F3">Blau</font> \n Ausgaben: <font color="#a12e30">Rot</font></string>
+    <string name="user_name">Benutzername</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="accounts">Konten</string>
+    <string name="no_data_available">Keine Daten verfügbar</string>
+    <string name="_2024">2024</string>
+    <string name="settings">Einstellungen</string>
+    <string name="ads">Werbung</string>
+    <string name="configuation">Konfiguration</string>
+    <string name="calculator">Taschenrechner</string>
+    <string name="feedback">Feedback</string>
+    <string name="help">Hilfe</string>
+    <string name="share">Teilen</string>
+    <string name="logout">Abmelden</string>
+    <string name="mon">Mo</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">Inhalt</string>
+    <string name="_29">29</string>
+    <string name="fri">Fr</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998</string>
+    <string name="bookmark">Lesezeichen</string>
+    <string name="may">Mai</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">oder</string>
+    <string name="transfer">Überweisung</string>
+    <string name="dollar">€</string> <!-- Assuming Euro as the currency symbol for German; you can change it to '$' if needed -->
+    <string name="to">Zu</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">Hinweis: Wenn Sie Ihre Daten sichern möchten, melden Sie sich hier an!</string>
+    <string name="sign_in">Anmelden</string>
+    <string name="privacy_policy">Datenschutzrichtlinie</string>
+    <string name="ads_free">Genervt von aufdringlichen Anzeigen, die Ihre App unterbrechen? Entfernen Sie Anzeigen mit einem einfachen In-App-Kauf. Genießen Sie ein nahtloses, ununterbrochenes Erlebnis, das auf Ihre Bedürfnisse zugeschnitten ist. Priorisieren Sie Ihr Ziel und entfesseln Sie das volle Potenzial der App mit einem werbefreien Upgrade.</string>
+    <string name="export_excel">Excel exportieren</string>
+    <string name="subuser">Unterbenutzer</string>
+    <string name="remove_ads">Abonnement</string>
+    <string name="change_language">Sprache ändern</string>
+    <string name="change_currency_">Währung ändern</string>
+    <string name="update_available">Update verfügbar</string>
+    <string name="update_note">Eine neue Version der App ist verfügbar. Bitte aktualisieren Sie, um fortzufahren.</string>
+    <string name="update_now">Jetzt aktualisieren</string>
+    <string name="later">Später</string>
+
+    <string name="daily">Täglich</string>
+    <string name="calendar">Kalender</string>
+    <string name="monthly">Monatlich</string>
+    <string name="note_">Hinweis</string>
+
+    <string name="weekly_">Wöchentlich</string>
+    <string name="monthly_">Monatlich</string>
+    <string name="anually_">Jährlich</string>
+    <string name="period_">Zeitraum</string>
+    <string name="after_purchase_subscription_restart_app">Nach dem Kauf des Abonnements, starten Sie die App neu</string>
+    <string name="annual">Jährlich</string>
+    <string name="download_your_record_excel_sheet">Laden Sie Ihr Excel-Datenblatt herunter</string>
+    <string name="ads_free_use_application">Werbefreie Nutzung der Anwendung</string>
+    <string name="you_can_use_unlimited_access">Sie können unbegrenzten Zugang nutzen</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">Entsperren Sie die gesamte Leistung dieses mobilen Tools und genießen Sie ein digitales Erlebnis wie nie zuvor!</string>
+    <string name="get_premium">Premium erhalten</string>
+    <string name="cancel_subscription">Abonnement kündigen</string>
+    <string name="add_user">Benutzer hinzufügen</string>
+    <string name="start_date">Startdatum:</string>
+    <string name="end_date">Enddatum:</string>
+    <string name="delete_reminder">Erinnerung löschen</string>
+    <string name="note_otp_sent_on_your_email_id">Hinweis: OTP an Ihre E-Mail-Adresse gesendet</string>
+    <string name="enter_otp">OTP eingeben</string>
+    <string name="otp">OTP</string>
+    <string name="verify_otp">OTP überprüfen</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">Ein Kauf wird bei Bestätigung auf Ihr Gmail-Konto angewendet.\n\nAbonnements werden automatisch erneuert, es sei denn, sie werden innerhalb von 24 Stunden vor Ablauf des aktuellen Zeitraums gekündigt. Sie können jederzeit in den Einstellungen Ihres Gmail-Kontos kündigen. Nicht genutzte Teile einer kostenlosen Testphase verfallen, wenn Sie ein Abonnement abschließen.</string>
+
+    <string-array name="spinner_items">
+        <item>Wöchentlich</item>
+        <item>Monatlich</item>
+        <item>Jährlich</item>
+        <item>Zeitraum</item>
+    </string-array>
+</resources>

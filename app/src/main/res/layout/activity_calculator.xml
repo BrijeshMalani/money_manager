@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".CalculatorActivity">
+
+    <EditText
+        android:id="@+id/result"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/background"
+        android:ems="10"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:gravity="center_vertical|end"
+        android:importantForAutofill="no"
+        android:inputType="numberSigned|numberDecimal"
+        android:minHeight="48dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black"
+        android:textSize="44sp"
+        android:textStyle="bold"
+        tools:ignore="LabelFor,SpeakableTextPresentCheck" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/operation"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/background"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="38sp" />
+
+        <EditText
+            android:id="@+id/newNumber"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/background"
+            android:ems="10"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:gravity="center_vertical|end"
+            android:importantForAutofill="no"
+            android:inputType="numberSigned|numberDecimal"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:ignore="LabelFor,SpeakableTextPresentCheck" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/clearText"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_buttonclear"
+            android:text="@string/ac"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            app:backgroundTint="#C3EED0"
+            tools:ignore="ButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonBracket"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/erase"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            tools:ignore="ButtonStyle" />
+
+        <Button
+            android:id="@+id/percentage"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/percentage"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            style="?android:attr/buttonBarButtonStyle" />
+
+
+        <Button
+            android:id="@+id/buttonDevide"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/divide"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            style="?android:attr/buttonBarButtonStyle" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_7"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/button8"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_8"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+
+        <Button
+            android:id="@+id/button9"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_9"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonMultiply"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/multiplay"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            style="?android:attr/buttonBarButtonStyle" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_4"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_5"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_6"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonMinus"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/minimize"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            tools:ignore="TextContrastCheck" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_1"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_2"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_3"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonAdd"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_function"
+            android:text="@string/add"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#C3E7FF"
+            tools:ignore="TextContrastCheck" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button0"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/_0"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonDot"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/dot"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/negSymobol"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_numbers"
+            android:text="@string/addminus"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            app:backgroundTint="#FDF9FC"
+            style="?android:attr/buttonBarButtonStyle" />
+
+        <Button
+            android:id="@+id/buttonEquals"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/background_equals"
+            android:text="@string/equal"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            app:backgroundTint="#DFD4F3"
+            tools:ignore="TextContrastCheck" />
+
+    </LinearLayout>
+</LinearLayout>

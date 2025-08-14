@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <item
+        android:id="@+id/transaction"
+        android:icon="@drawable/ic_baseline_transaction_24"
+        android:title="@string/transaction"
+        tools:layout="@layout/fragment_transaction" />
+    <item
+        android:id="@+id/stats"
+        android:icon="@drawable/ic_baseline_insert_chart_outlined_24"
+        android:title="@string/stats"
+        tools:layout="@layout/fragment_stats" />
+    <item
+        android:id="@+id/accounts"
+        android:icon="@drawable/ic_baseline_account_view_24"
+        android:title="@string/accounts"
+        tools:layout="@layout/fragment_accounts" />
+    <item
+        android:id="@+id/more"
+        android:icon="@drawable/ic_baseline_more_horiz_24"
+        android:title="@string/more"
+        tools:layout="@layout/fragment_more" />
+</menu>

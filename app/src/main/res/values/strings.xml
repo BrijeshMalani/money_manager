@@ -1,0 +1,307 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">Retry</string>
+    <string name="alert_dialogue_success_login">You have Successfully LoggedIn to your Account !</string>
+    <string name="alert_dialogue_ok">OK</string>
+    <string name="alert_dialogue_yes">Yes</string>
+    <string name="alert_dialogue_no">No</string>
+    <string name="alert_delete_category">Delete Category !</string>
+    <string name="alert_delete_account">Delete Account !</string>
+    <string name="alert_delete_transaction">Delete Transaction !</string>
+    <string name="alert_bookmark_transaction">Bookmark Transaction !</string>
+    <string name="alert_exit_dialog">Are You Sure You Want To Exit !</string>
+    <string name="select_languages">Select Languages</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">Error</string>
+    <string name="backspace">Backspace</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. Add Transaction</u></string>
+    <string name="help_desc1">      <b>1.Click on the "+" Button</b>\n
+        You’ll see a floating action button (FAB) with a "+" sign at the bottom of the screen. Tap on it to begin adding a new transaction.\n
+        <b>2.Select Transaction Type</b>\n
+        Choose whether you want to add an "Income" or "Expense" by selecting the appropriate option.\n
+        <b>3.Enter Transaction Details</b>\n
+        * Amount: Enter the transaction amount. Make sure to enter a valid number.\n
+        * Category: Select a category (e.g., Food, Transport, Salary) that best describes the transaction.\n
+        * Date: Choose the date of the transaction. By default, today’s date will be selected, but you can change it if needed.\n
+        * Notes (Optional): Add any notes that might help you remember the purpose of this transaction.\n
+        <b>4.Save the Transaction</b>\n
+        Once you’ve filled in all the details, tap on the "Save" or "Add Transaction" button to save it to your records.</string>
+    <string name="help_t2"><u>2. See All Transaction</u></string>
+    <string name="help_desc2">You can see your all transactions in Transaction tab</string>
+    <string name="help_t3"><u>3.Add and Manage Notes</u></string>
+    <string name="help_desc3"><b>       1. Add a Note to a Transaction</b>\n
+        * Step 1: After entering the amount, category, and other details, find the "Notes" field (optional).\n
+        * Step 2: Tap the field and type in any details you want to remember about this transaction, such as "Dinner with friends" or "Bonus payment for project completion."\n
+        * Step 3: Once done, continue and save the transaction.\n
+    <b>2. View or Edit a Note</b>\n
+        * Step 1: Go to the "Transactions" tab and find the transaction you want to review.\n
+        * Step 2: Tap on the transaction to open its details.\n
+        * Step 3: Scroll down to the "Notes" section to see the note you added.\n
+        * Step 4: If you want to edit it, simply click on the note, make the necessary changes, and save it.\n
+    <b>3. Delete a Note</b>\n
+        * Step 1: Open the transaction details by tapping on the transaction in your history.\n
+        * Step 2: Tap on the "Notes" field, erase the text, and then save the transaction. The note will be removed.</string>
+    <string name="help_t4"><u>4.View Category-Wise Transaction with Graphs</u></string>
+    <string name="help_desc4"><b>       1. Open the Stats Section</b>\n
+        * Step 1: Launch the Money Expense &amp; Budget Manager app and navigate to the "Stats" section from the main    dashboard.\n
+        * Step 2: In this section, you will find a variety of reports that break down your financial activities."\n
+    <b>2. Income and Expense Graph</b>\n
+        * Income is represented in one color (e.g., green), showing how much you’ve earned in each category.\n
+        * Expenses are represented in another color (e.g., red), showing how much you’ve spent in each category.\n</string>
+    <string name="help_t5"><u>5.View Transactions by Payment Method</u></string>
+    <string name="help_desc5">
+    <b>1. Filter by Payment Method</b>\n
+        * Step 1: Launch the Money Expense &amp; Budget Manager app and navigate to the "Accounts" section from the maindashboard.\n
+        * Step 2: In this section, you will find a variety of reports that break down your financial activities."\n
+    <b>2. Review the Filtered Transactions</b>\n
+        * You will now see a list of all transactions made with the selected payment method.\n
+        * For each transaction, you can view details such as:\n
+        * Amount\n
+        * Date and Time\n
+        * Category\n
+        * Transaction Type (Income or Expense)\n
+        * Notes (if added)\n
+    <b>3. Analyze Your Spending and Income by Payment Method</b>\n
+        * Use this feature to analyze how much you’re spending or earning using different payment methods.\n
+        * You can also get a clearer picture of which payment method you use most frequently for your financial transactions.\n</string>
+    <string name="help_t6"><u>6.Set Mobile Screen Lock and App Lock for Security</u></string>
+    <string name="help_desc6">
+    <b>1. Set Up Mobile Screen Lock (Phone Settings)</b>\n
+        * Step 1: Open the More tab and select passcode menu\n
+        * Step 2: Navigate to the Security or Lock Screen section (this may vary by device).\n
+        * Step 3: Choose your preferred screen lock method: Pattern, PIN, Password, or Fingerprint (if your device supports it).\n
+    <b>2. Enable App Lock for the Money Expense &amp; Budget Manager App</b>\n
+        * Step 1: Open the More tab and select passcode menu\n
+        * Step 2: set new Password, reset new Password, delete password and set mobile screen lock as password\n
+        * Step 3: Choose your preferred app lock method:\n
+            * PIN: A 4-digit code to access the app.\n
+            * Pattern: Draw a pattern to unlock.\n
+            * Fingerprint/Face Unlock: Use your biometric data for faster, secure access (available only if your device supports it).\n
+    <b>4. Ensure Maximum Security</b>\n
+        * Use both your device screen lock and the app lock in the Money Expense &amp; Budget Manager app.\n
+        * Enable biometric authentication for faster and more secure access.\n</string>
+    <string name="help_t7"><u>7.Set a Reminder in the Money Expense &amp; Budget Manager App</u></string>
+    <string name="help_desc7">
+        <b>1. Open the Reminder Section</b>\n
+        * Step 1: Launch the Money Expense &amp; Budget Manager app and navigate to the "Reminders" section from the main menu or settings.\n
+        * Step 2: Tap on "Add Reminder" to create a new one.\n
+        <b>2. Set Date and Time</b>\n
+        * Step 1: Choose the date when the reminder should trigger. You can pick today, tomorrow, or any future date.\n
+        * Step 2: Set the time for the reminder notification. This ensures you will be notified at the best time for you, whether in the morning, afternoon, or evening.\n
+        <b>3. Add Notes (Optional)</b>\n
+        * Step 1: You can add notes for additional details if necessary. For example, "Rent payment for October" or "Electricity bill payment."\n
+        <b>4. Save the Reminder</b>\n
+        * Step 1: After entering all the details, tap on the "Save" or "Set Reminder" button.\n
+        * Step 2: The reminder will now be added to your list, and you’ll receive a notification at the scheduled time.\n</string>
+    <string name="help_t8"><u>8.Use the Calculator in the Money Expense &amp; Budget Manager App</u></string>
+    <string name="help_desc8">
+        <b>1. Open the Calculator</b>\n
+        * Step 1: Launch the Money Expense &amp; Budget Manager app and navigate to the "Calculator" section, typically accessible from the main menu or through a floating action button on the transaction entry screen.\n
+        * Step 2: The calculator will open, ready for you to input numbers.\n</string>
+    <string name="todo">TODO</string>
+    <string name="income">INCOME</string>
+    <string name="_00">00</string>
+    <string name="expenses">EXPENSES</string>
+    <string name="total">TOTAL</string>
+    <string name="add_account">Add Account</string>
+    <string name="edit_account">Edit Account</string>
+    <string name="save">Save</string>
+    <string name="account">Account</string>
+    <string name="note">Note</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">Add Category</string>
+    <string name="edit_category">Edit Category</string>
+    <string name="category">Category</string>
+    <string name="configuration">Configuration</string>
+    <string name="income_category_setting">Income Category Setting</string>
+    <string name="expense_category_setting">Expense Category Setting</string>
+    <string name="income_expense_color">Income Expense Color</string>
+    <string name="passcode">Passcode</string>
+    <string name="reminder">Reminder</string>
+    <string name="we_value_your_feedback">We value your feedback!</string>
+    <string name="send_feedback_via_email">Send Feedback via Email</string>
+    <string name="leave_a_review_on_play_store">Leave a Review on Play Store</string>
+    <string name="fill_out_feedback_form">Fill out Feedback Form</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="email">Email</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">Note: We will sent link on your mail for password reset</string>
+    <string name="daily_manager_help_center">Money Expense &amp; Budget Manager Help Center</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="log_in">LOG IN</string>
+    <string name="forgot_password_">Forgot Password?</string>
+    <string name="don_t_have_an_account_sign_up_here">Don\'t have an account? <font color="#2196F3">Sign up here.</font></string>
+    <string name="transaction">Transaction</string>
+    <string name="stats">Stats</string>
+    <string name="more">More</string>
+    <string name="data_not_available">Data Not Available</string>
+    <string name="enter_passcode">Enter Passcode</string>
+    <string name="enter_4_digit_passcode">Enter 4-digit Passcode</string>
+    <string name="submit">Submit</string>
+    <string name="delete_passcode">Delete Passcode</string>
+    <string name="set_password">Set Password</string>
+    <string name="delete_password">Delete Password</string>
+    <string name="screen_lock_set_as_app_lock">Screen Lock Set As App Lock</string>
+    <string name="disable_app_lock">Disable App Lock</string>
+    <string name="registraion">Registraion</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="name">Name</string>
+    <string name="already_have_account_sign_in_here">Already have account? <font color="#2196F3">Sign in here.</font></string>
+    <string name="title_">Title :</string>
+    <string name="reminder_title">Reminder Title</string>
+    <string name="description_">Description :</string>
+    <string name="reminder_content">Reminder Content</string>
+    <string name="pick_date">Pick Date</string>
+    <string name="date">Date</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="time">Time</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="enter_old_passcode">Enter Old Passcode</string>
+    <string name="enter_new_passcode">Enter New Passcode</string>
+    <string name="reset_passcode">Reset Passcode</string>
+    <string name="set_passcode">Set Passcode</string>
+    <string name="search">Search</string>
+    <string name="search_notes_ntry">Search Entry Notes</string>
+    <string name="secure_expense">Secure Expense</string>
+    <string name="from">From</string>
+    <string name="expense">Expense</string>
+    <string name="income_">Income</string>
+    <string name="expense_">Expense</string>
+    <string name="amount">Amount</string>
+    <string name="delete">Delete</string>
+    <string name="categoy">Categoy</string>
+    <string name="no_internet">NO INTERNET</string>
+    <string name="color_setting">Color Setting</string>
+    <string name="nby_default_income_and_expense_color_is">\nBy default Income and expense color is:</string>
+    <string name="income_blue_n_expense_red"> Income :<font color="#2196F3"> Blue</font>  \n Expense : <font color="#a12e30">Red</font></string>
+    <string name="user_name">User Name</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="accounts">Accounts</string>
+    <string name="no_data_available">No Data available</string>
+    <string name="_2024">2024</string>
+    <string name="settings">Settings</string>
+    <string name="ads">Ads</string>
+    <string name="configuation">Configuation</string>
+    <string name="calculator">Calculator</string>
+    <string name="feedback">Feedback</string>
+    <string name="help">Help</string>
+    <string name="share">Share</string>
+    <string name="logout">Logout</string>
+    <string name="mon">Mon</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">Content</string>
+    <string name="_29">29</string>
+    <string name="fri">Fri</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="may">May</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">or</string>
+    <string name="transfer">Transfer</string>
+    <string name="dollar">$</string>
+    <string name="to">To</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">note: If you want to secure your data! sign in here</string>
+    <string name="sign_in">Sign in</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="ads_free">Tired of intrusive ads interrupting your App\'s ? Remove ads with a simple in-app purchase. Enjoy a seamless, uninterrupted experience tailored to your needs. Prioritize your Goal and unlock the full potential of App with an ad-free upgrade.</string>
+    <string name="export_excel">Export Excel</string>
+    <string name="subuser">SubUser</string>
+    <string name="remove_ads">Subscription</string>
+    <string name="change_language">Change Language</string>
+    <string name="change_currency_">Change Currency</string>
+    <string name="update_available">Update Available</string>
+    <string name="update_note">A new version of the app is available. Please update to continue.</string>
+    <string name="update_now">Update Now</string>
+    <string name="later">Later</string>
+
+    <string name="daily">Daily</string>
+    <string name="calendar">Calendar</string>
+    <string name="monthly">Monthly</string>
+    <string name="note_">Note</string>
+
+    <string name="weekly_">Weekly</string>
+    <string name="monthly_">Monthly</string>
+    <string name="anually_">Anually</string>
+    <string name="period_">Period</string>
+    <string name="after_purchase_subscription_restart_app">Note:After Purchase Subscription Restart App</string>
+    <string name="annual">Annual</string>
+    <string name="download_your_record_excel_sheet">Download your record Excel sheet</string>
+    <string name="ads_free_use_application">Ads Free Use Application</string>
+    <string name="you_can_use_unlimited_access">You can Use Unlimited Access</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">Unlock all the power of this mobile tool and \n enjoy digital experiance loke never before!</string>
+    <string name="get_premium">Get Premium</string>
+    <string name="cancel_subscription">Cancel Subscription</string>
+    <string name="add_user">Add User</string>
+    <string name="start_date">Start Date:</string>
+    <string name="end_date">End Date:</string>
+    <string name="delete_reminder">Delete Reminder</string>
+    <string name="note_otp_sent_on_your_email_id">Note: OTP sent on Your Email Id</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="otp">OTP</string>
+    <string name="verify_otp">Verify Otp</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">A purchase will be applied to your Gmail a account on confirmation.\n\nSubscriptions will atomatically renew unless canceled within 24 hours before the end of the current period. You can cancel anytime with your gmail account setting. Any unused portion of a free trial will be forfeited if you purchase a subscription.</string>
+
+    <string-array name="spinner_items">
+        <item>@string/weekly_</item>
+        <item>@string/monthly_</item>
+        <item>@string/anually_</item>
+        <item>@string/period_</item>
+    </string-array>
+</resources>

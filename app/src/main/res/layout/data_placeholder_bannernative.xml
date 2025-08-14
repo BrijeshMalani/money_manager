@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="3sp"
+    android:orientation="vertical"
+    android:layout_marginStart="10dp">
+
+    <LinearLayout
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <View
+            android:id="@+id/thumbnail"
+            android:layout_width="50sp"
+            android:layout_height="50sp"
+            android:layout_marginEnd="16sp"
+            android:layout_marginTop="10sp"
+            android:background="@drawable/shimmerbutton"
+            />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/thumbnail"
+            android:layout_marginTop="10sp"
+            android:orientation="vertical"
+            >
+            <View
+                android:layout_width="100dp"
+                android:layout_height="15sp"
+                android:background="@drawable/shimmerbutton" />
+            <View
+                android:layout_width="30dp"
+                android:layout_height="8sp"
+                android:layout_marginTop="10sp"
+                android:background="@drawable/shimmerbutton" />
+        </LinearLayout>
+
+        <View
+            android:layout_gravity="center"
+            android:layout_marginStart="80sp"
+            android:layout_marginEnd="10sp"
+            android:layout_width="100sp"
+            android:layout_height="35sp"
+            android:background="@drawable/shimmerbutton" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

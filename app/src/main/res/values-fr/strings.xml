@@ -1,0 +1,307 @@
+<resources>
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">Réessayer</string>
+    <string name="alert_dialogue_success_login">Vous vous êtes connecté avec succès à votre compte !</string>
+    <string name="alert_dialogue_ok">OK</string>
+    <string name="alert_dialogue_yes">Oui</string>
+    <string name="alert_dialogue_no">Non</string>
+    <string name="alert_delete_category">Supprimer la Catégorie !</string>
+    <string name="alert_delete_account">Supprimer le Compte !</string>
+    <string name="alert_delete_transaction">Supprimer la Transaction !</string>
+    <string name="alert_bookmark_transaction">Mettre en Favoris la Transaction !</string>
+    <string name="alert_exit_dialog">Êtes-vous sûr de vouloir quitter ?</string>
+    <string name="select_languages">Sélectionner une Langue</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">Erreur</string>
+    <string name="backspace">Retour arrière</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. Ajouter une transaction</u></string>
+    <string name="help_desc1">      <b>1.Cliquez sur le bouton "+" </b>\n
+        Vous verrez un bouton d\'action flottant (FAB) avec un signe "+" en bas de l\'écran. Appuyez dessus pour commencer à ajouter une nouvelle transaction.\n
+        <b>2.Sélectionnez le type de transaction</b>\n
+        Choisissez si vous souhaitez ajouter un "Revenu" ou une "Dépense" en sélectionnant l\'option appropriée.\n
+        <b>3.Entrez les détails de la transaction</b>\n
+        * Montant : Entrez le montant de la transaction. Assurez-vous d\'entrer un nombre valide.\n
+        * Catégorie : Sélectionnez une catégorie (par exemple, Nourriture, Transport, Salaire) qui décrit le mieux la transaction.\n
+        * Date : Choisissez la date de la transaction. Par défaut, la date d\'aujourd\'hui sera sélectionnée, mais vous pouvez la modifier si nécessaire.\n
+        * Notes (Optionnel) : Ajoutez des notes qui pourraient vous aider à vous souvenir de l\'objectif de cette transaction.\n
+        <b>4.Enregistrez la transaction</b>\n
+        Une fois que vous avez rempli tous les détails, appuyez sur le bouton "Enregistrer" ou "Ajouter une transaction" pour l\'enregistrer dans vos archives.</string>
+    <string name="help_t2"><u>2. Voir toutes les transactions</u></string>
+    <string name="help_desc2">Vous pouvez voir toutes vos transactions dans l\'onglet Transaction</string>
+    <string name="help_t3"><u>3.Ajouter et gérer les notes</u></string>
+    <string name="help_desc3"><b>       1. Ajouter une note à une transaction</b>\n
+        * Étape 1 : Après avoir saisi le montant, la catégorie et d\'autres détails, trouvez le champ "Notes" (optionnel).\n
+        * Étape 2 : Appuyez sur le champ et tapez tous les détails que vous souhaitez retenir sur cette transaction, comme "Dîner avec des amis" ou "Paiement de bonus pour la fin de projet".\n
+        * Étape 3 : Une fois terminé, continuez et enregistrez la transaction.\n
+    <b>2. Voir ou modifier une note</b>\n
+        * Étape 1 : Allez dans l\'onglet "Transactions" et trouvez la transaction que vous souhaitez examiner.\n
+        * Étape 2 : Appuyez sur la transaction pour ouvrir ses détails.\n
+        * Étape 3 : Faites défiler jusqu\'à la section "Notes" pour voir la note que vous avez ajoutée.\n
+        * Étape 4 : Si vous souhaitez la modifier, cliquez simplement sur la note, apportez les modifications nécessaires et enregistrez-la.\n
+    <b>3. Supprimer une note</b>\n
+        * Étape 1 : Ouvrez les détails de la transaction en appuyant sur la transaction dans votre historique.\n
+        * Étape 2 : Appuyez sur le champ "Notes", effacez le texte, puis enregistrez la transaction. La note sera supprimée.</string>
+    <string name="help_t4"><u>4.Voir les transactions par catégorie avec des graphiques</u></string>
+    <string name="help_desc4"><b>       1. Ouvrir la section Statistiques</b>\n
+        * Étape 1 : Lancez l\'application Money Expense &amp; Budget Manager et accédez à la section "Statistiques" depuis le tableau de bord principal.\n
+        * Étape 2 : Dans cette section, vous trouverez une variété de rapports décomposant vos activités financières.\n
+    <b>2. Graphique des revenus et des dépenses</b>\n
+        * Les revenus sont représentés par une couleur (par exemple, vert), montrant combien vous avez gagné dans chaque catégorie.\n
+        * Les dépenses sont représentées par une autre couleur (par exemple, rouge), montrant combien vous avez dépensé dans chaque catégorie.\n</string>
+    <string name="help_t5"><u>5.Voir les transactions par méthode de paiement</u></string>
+    <string name="help_desc5">
+    <b>1. Filtrer par méthode de paiement</b>\n
+        * Étape 1 : Lancez l\'application Money Expense &amp; Budget Manager et accédez à la section "Comptes" depuis le tableau de bord principal.\n
+        * Étape 2 : Dans cette section, vous trouverez une variété de rapports décomposant vos activités financières.\n
+    <b>2. Revoir les transactions filtrées</b>\n
+        * Vous verrez maintenant une liste de toutes les transactions effectuées avec la méthode de paiement sélectionnée.\n
+        * Pour chaque transaction, vous pouvez consulter des détails tels que :\n
+        * Montant\n
+        * Date et heure\n
+        * Catégorie\n
+        * Type de transaction (Revenu ou Dépense)\n
+        * Notes (si ajoutées)\n
+    <b>3. Analysez vos dépenses et revenus par méthode de paiement</b>\n
+        * Utilisez cette fonctionnalité pour analyser combien vous dépensez ou gagnez en utilisant différentes méthodes de paiement.\n
+        * Vous pouvez également obtenir une image plus claire de la méthode de paiement que vous utilisez le plus fréquemment pour vos transactions financières.\n</string>
+    <string name="help_t6"><u>6.Configurer le verrouillage de l\'écran et le verrouillage de l\'application pour la sécurité</u></string>
+    <string name="help_desc6">
+    <b>1. Configurez le verrouillage de l\'écran mobile (Paramètres du téléphone)</b>\n
+        * Étape 1 : Ouvrez l\'onglet Plus et sélectionnez le menu de mot de passe\n
+        * Étape 2 : Accédez à la section Sécurité ou Écran de verrouillage (cela peut varier selon l\'appareil).\n
+        * Étape 3 : Choisissez votre méthode de verrouillage d\'écran préférée : Modèle, PIN, Mot de passe ou Empreinte digitale (si votre appareil le prend en charge).\n
+    <b>2. Activez le verrouillage de l\'application pour l\'application Money Expense &amp; Budget Manager</b>\n
+        * Étape 1 : Ouvrez l\'onglet Plus et sélectionnez le menu de mot de passe\n
+        * Étape 2 : Configurez un nouveau mot de passe, réinitialisez un mot de passe, supprimez le mot de passe et définissez le verrouillage de l\'écran mobile comme mot de passe\n
+        * Étape 3 : Choisissez votre méthode de verrouillage d\'application préférée :\n
+            * PIN : Un code à 4 chiffres pour accéder à l\'application.\n
+            * Modèle : Dessinez un modèle pour déverrouiller.\n
+            * Empreinte digitale/Déverrouillage facial : Utilisez vos données biométriques pour un accès plus rapide et sécurisé (disponible uniquement si votre appareil le prend en charge).\n
+    <b>4. Assurez une sécurité maximale</b>\n
+        * Utilisez à la fois le verrouillage de l\'écran de votre appareil et le verrouillage de l\'application dans l\'application Money Expense &amp; Budget Manager.\n
+        * Activez l\'authentification biométrique pour un accès plus rapide et sécurisé.\n</string>
+    <string name="help_t7"><u>7.Configurer un rappel dans l\'application Money Expense &amp; Budget Manager</u></string>
+    <string name="help_desc7">
+        <b>1. Ouvrir la section Rappel</b>\n
+        * Étape 1 : Lancez l\'application Money Expense &amp; Budget Manager et accédez à la section "Rappels" depuis le menu principal ou les paramètres.\n
+        * Étape 2 : Appuyez sur "Ajouter un rappel" pour en créer un nouveau.\n
+        <b>2. Définir la date et l\'heure</b>\n
+        * Étape 1 : Choisissez la date à laquelle le rappel doit se déclencher. Vous pouvez choisir aujourd\'hui, demain ou toute date future.\n
+        * Étape 2 : Définissez l\'heure de la notification de rappel. Cela garantit que vous serez notifié au meilleur moment pour vous, que ce soit le matin, l\'après-midi ou le soir.\n
+        <b>3. Ajouter des notes (Optionnel)</b>\n
+        * Étape 1 : Vous pouvez ajouter des notes pour plus de détails si nécessaire. Par exemple, "Paiement du loyer pour octobre" ou "Paiement de la facture d\'électricité".\n
+        <b>4. Enregistrez le rappel</b>\n
+        * Étape 1 : Après avoir saisi tous les détails, appuyez sur le bouton "Enregistrer" ou "Configurer un rappel".\n
+        * Étape 2 : Le rappel sera désormais ajouté à votre liste et vous recevrez une notification à l\'heure prévue.\n</string>
+    <string name="help_t8"><u>8.Utiliser la calculatrice dans l\'application Money Expense &amp; Budget Manager</u></string>
+    <string name="help_desc8">
+        <b>1. Ouvrir la calculatrice</b>\n
+        * Étape 1 : Lancez l\'application Money Expense &amp; Budget Manager et accédez à la section "Calculatrice", généralement accessible depuis le menu principal ou via un bouton d\'action flottant sur l\'écran de saisie de transaction.\n
+        * Étape 2 : La calculatrice s\'ouvrira, prête à recevoir des nombres.\n</string>
+    <string name="todo">À FAIRE</string>
+    <string name="income">REVENU</string>
+    <string name="_00">00</string>
+    <string name="expenses">DÉPENSES</string>
+    <string name="total">TOTAL</string>
+    <string name="add_account">Ajouter un compte</string>
+    <string name="edit_account">Modifier le compte</string>
+    <string name="save">Enregistrer</string>
+    <string name="account">Compte</string>
+    <string name="note">Note</string>
+    <string name="select_date">Sélectionner une date</string>
+    <string name="select_time">Sélectionner une heure</string>
+    <string name="title">Titre</string>
+    <string name="description">Description</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">Ajouter une catégorie</string>
+    <string name="edit_category">Modifier la catégorie</string>
+    <string name="category">Catégorie</string>
+    <string name="configuration">Configuration</string>
+    <string name="income_category_setting">Paramètres des catégories de revenus</string>
+    <string name="expense_category_setting">Paramètres des catégories de dépenses</string>
+    <string name="income_expense_color">Couleur des revenus et des dépenses</string>
+    <string name="passcode">Code d\'accès</string>
+    <string name="reminder">Rappel</string>
+    <string name="we_value_your_feedback">Nous apprécions vos commentaires !</string>
+    <string name="send_feedback_via_email">Envoyer des commentaires par e-mail</string>
+    <string name="leave_a_review_on_play_store">Laisser un avis sur le Play Store</string>
+    <string name="fill_out_feedback_form">Remplir le formulaire de feedback</string>
+    <string name="forgot_password">Mot de passe oublié</string>
+    <string name="email">E-mail</string>
+    <string name="reset_password">Réinitialiser le mot de passe</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">Note : Nous enverrons un lien sur votre e-mail pour réinitialiser votre mot de passe</string>
+    <string name="daily_manager_help_center">Centre d\'aide Money Expense &amp; Budget Manager</string>
+    <string name="login">Connexion</string>
+    <string name="password">Mot de passe</string>
+    <string name="log_in">CONNEXION</string>
+    <string name="forgot_password_">Mot de passe oublié ?</string>
+    <string name="don_t_have_an_account_sign_up_here">Vous n\'avez pas de compte ? <font color="#2196F3">Inscrivez-vous ici.</font></string>
+    <string name="transaction">Transaction</string>
+    <string name="stats">Statistiques</string>
+    <string name="more">Plus</string>
+    <string name="data_not_available">Données non disponibles</string>
+    <string name="enter_passcode">Entrez le code d\'accès</string>
+    <string name="enter_4_digit_passcode">Entrez un code à 4 chiffres</string>
+    <string name="submit">Soumettre</string>
+    <string name="delete_passcode">Supprimer le code d\'accès</string>
+    <string name="set_password">Définir un mot de passe</string>
+    <string name="delete_password">Supprimer le mot de passe</string>
+    <string name="screen_lock_set_as_app_lock">Verrouillage d\'écran défini comme verrouillage d\'application</string>
+    <string name="disable_app_lock">Désactiver le verrouillage de l\'application</string>
+    <string name="registraion">Inscription</string>
+    <string name="send_otp">Envoyer OTP</string>
+    <string name="name">Nom</string>
+    <string name="already_have_account_sign_in_here">Vous avez déjà un compte ? <font color="#2196F3">Connectez-vous ici.</font></string>
+    <string name="title_">Titre :</string>
+    <string name="reminder_title">Titre du rappel</string>
+    <string name="description_">Description :</string>
+    <string name="reminder_content">Contenu du rappel</string>
+    <string name="pick_date">Choisir une date</string>
+    <string name="date">Date</string>
+    <string name="pick_time">Choisir une heure</string>
+    <string name="time">Heure</string>
+    <string name="set_reminder">Définir un rappel</string>
+    <string name="enter_old_passcode">Entrez l\'ancien code d\'accès</string>
+    <string name="enter_new_passcode">Entrez le nouveau code d\'accès</string>
+    <string name="reset_passcode">Réinitialiser le code d\'accès</string>
+    <string name="set_passcode">Définir le code secret</string>
+    <string name="search">Rechercher</string>
+    <string name="search_notes_ntry">Rechercher des notes ou des entrées</string>
+    <string name="secure_expense">Dépense sécurisée</string>
+    <string name="from">De</string>
+    <string name="expense">Dépense</string>
+    <string name="income_">Revenu</string>
+    <string name="expense_">Dépense</string>
+    <string name="amount">Montant</string>
+    <string name="delete">Supprimer</string>
+    <string name="categoy">Catégorie</string>
+    <string name="no_internet">PAS D\'INTERNET</string>
+    <string name="color_setting">Paramètre de couleur</string>
+    <string name="nby_default_income_and_expense_color_is">\nPar défaut, la couleur des revenus et des dépenses est :</string>
+    <string name="income_blue_n_expense_red"> Revenu :<font color="#2196F3"> Bleu</font>  \n Dépense : <font color="#a12e30">Rouge</font></string>
+    <string name="user_name">Nom d\'utilisateur</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="accounts">Comptes</string>
+    <string name="no_data_available">Aucune donnée disponible</string>
+    <string name="_2024">2024</string>
+    <string name="settings">Paramètres</string>
+    <string name="ads">Publicités</string>
+    <string name="configuation">Configuration</string>
+    <string name="calculator">Calculatrice</string>
+    <string name="feedback">Feedback</string>
+    <string name="help">Aide</string>
+    <string name="share">Partager</string>
+    <string name="logout">Déconnexion</string>
+    <string name="mon">Lun</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">Contenu</string>
+    <string name="_29">29</string>
+    <string name="fri">Ven</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998</string>
+    <string name="bookmark">Marque-page</string>
+    <string name="may">Mai</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">ou</string>
+    <string name="transfer">Transférer</string>
+    <string name="dollar">€</string> <!-- Assuming you\'re referring to Euro, adjust as needed -->
+    <string name="to">À</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">note : Si vous voulez sécuriser vos données ! Connectez-vous ici</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="ads_free">Marre des publicités intrusives qui interrompent votre application ? Supprimez les publicités avec un simple achat intégré. Profitez d\'une expérience fluide et ininterrompue, adaptée à vos besoins. Priorisez votre objectif et débloquez tout le potentiel de l\'application avec une mise à niveau sans publicité.</string>
+    <string name="export_excel">Exporter vers Excel</string>
+    <string name="subuser">Sous-utilisateur</string>
+    <string name="remove_ads">Abonnement</string>
+    <string name="change_language">Changer la langue</string>
+    <string name="change_currency_">Changer la devise</string>
+    <string name="update_available">Mise à jour disponible</string>
+    <string name="update_note">Une nouvelle version de l\'application est disponible. Veuillez mettre à jour pour continuer.</string>
+    <string name="update_now">Mettre à jour maintenant</string>
+    <string name="later">Plus tard</string>
+
+    <string name="daily">Quotidien</string>
+    <string name="calendar">Calendrier</string>
+    <string name="monthly">Mensuel</string>
+    <string name="note_">Note</string>
+
+    <string name="weekly_">Hebdomadaire</string>
+    <string name="monthly_">Mensuel</string>
+    <string name="anually_">Annuel</string>
+    <string name="period_">Période</string>
+    <string name="after_purchase_subscription_restart_app">Après l\'achat de l\'abonnement, redémarrez l\'application</string>
+    <string name="annual">Annuel</string>
+    <string name="download_your_record_excel_sheet">Téléchargez votre feuille de calcul Excel</string>
+    <string name="ads_free_use_application">Utiliser l\'application sans publicité</string>
+    <string name="you_can_use_unlimited_access">Vous pouvez utiliser un accès illimité</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">Déverrouillez toute la puissance de cet outil mobile et profitez d\'une expérience numérique comme jamais auparavant !</string>
+    <string name="get_premium">Obtenez Premium</string>
+    <string name="cancel_subscription">Annuler l\'abonnement</string>
+    <string name="add_user">Ajouter un utilisateur</string>
+    <string name="start_date">Date de début :</string>
+    <string name="end_date">Date de fin :</string>
+    <string name="delete_reminder">Supprimer le rappel</string>
+    <string name="note_otp_sent_on_your_email_id">Remarque : OTP envoyé sur votre adresse e-mail</string>
+    <string name="enter_otp">Entrez OTP</string>
+    <string name="otp">OTP</string>
+    <string name="verify_otp">Vérifier OTP</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">Un achat sera appliqué à votre compte Gmail lors de la confirmation.\n\nLes abonnements seront automatiquement renouvelés à moins d\'être annulés dans les 24 heures avant la fin de la période en cours. Vous pouvez annuler à tout moment dans les paramètres de votre compte Gmail. Toute portion inutilisée d\'une période d\essai gratuite sera annulée si vous achetez un abonnement.</string>
+
+    <string-array name="spinner_items">
+        <item>@string/weekly_</item>
+        <item>@string/monthly_</item>
+        <item>@string/anually_</item>
+        <item>@string/period_</item>
+    </string-array>
+</resources>

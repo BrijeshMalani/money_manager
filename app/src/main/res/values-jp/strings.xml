@@ -1,0 +1,307 @@
+<resources>
+    <string name="app_name">Money Manager : Budget &amp; Expense</string>
+    <string name="Retry">再試行</string>
+    <string name="alert_dialogue_success_login">アカウントに正常にログインしました！</string>
+    <string name="alert_dialogue_ok">OK</string>
+    <string name="alert_dialogue_yes">はい</string>
+    <string name="alert_dialogue_no">いいえ</string>
+    <string name="alert_delete_category">カテゴリーを削除します！</string>
+    <string name="alert_delete_account">アカウントを削除します！</string>
+    <string name="alert_delete_transaction">取引を削除します！</string>
+    <string name="alert_bookmark_transaction">取引をブックマークします！</string>
+    <string name="alert_exit_dialog">本当に終了しますか？</string>
+    <string name="select_languages">言語を選択</string>
+
+    <string name="button_clear">C</string>
+    <string name="button_root"> √ </string>
+    <string name="button_plus"> + </string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+    <string name="button_minus"> - </string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_mul"> x </string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_div"> / </string>
+    <string name="button_dot"> . </string>
+    <string name="button_0">0</string>
+    <string name="button_equals"> = </string>
+    <string name="button_mod"> % </string>
+    <string name="button_pow"> ^ </string>
+    <string name="error">エラー</string>
+    <string name="backspace">バックスペース</string>
+    <string name="GoogleClientId">272319249359-v5ldu1ngcs5u8fkfarp10ah97dp6lls1.apps.googleusercontent.com</string>
+
+    <string name="help_t1"><u>1. トランザクションの追加</u></string>
+    <string name="help_desc1"><b>1. "+" ボタンをクリック</b>\n
+画面下部にある "+" 記号の浮動アクションボタン (FAB) をタップして、新しいトランザクションの追加を開始します。\n
+<b>2. トランザクションタイプの選択</b>\n
+「収入」または「支出」のどちらかを選択します。\n
+<b>3. トランザクション詳細の入力</b>\n
+* 金額：トランザクションの金額を入力します。有効な数字を入力してください。\n
+* カテゴリ：トランザクションに最も適したカテゴリを選択します（例：食費、交通費、給料）。\n
+* 日付：トランザクションの日付を選択します。デフォルトでは本日の日付が選択されますが、必要に応じて変更できます。\n
+* メモ（オプション）：トランザクションの目的を記録するためのメモを追加できます。\n
+<b>4. トランザクションを保存</b>\n
+すべての詳細を入力したら、「保存」または「トランザクションを追加」ボタンをタップして、記録に保存します。</string>
+    <string name="help_t2"><u>2. すべてのトランザクションを見る</u></string>
+    <string name="help_desc2">「トランザクション」タブで、すべてのトランザクションを見ることができます。</string>
+    <string name="help_t3"><u>3. メモの追加と管理</u></string>
+    <string name="help_desc3"><b>1. トランザクションにメモを追加する</b>\n
+* ステップ1：金額、カテゴリ、その他の詳細を入力した後、「メモ」フィールド（オプション）を見つけます。\n
+* ステップ2：フィールドをタップして、トランザクションに関する詳細なメモを入力します（例：「友達とのディナー」や「プロジェクト完了のボーナス支払い」）。\n
+* ステップ3：入力が完了したら、トランザクションを保存します。\n
+<b>2. メモの表示または編集</b>\n
+* ステップ1：「トランザクション」タブに移動し、レビューしたいトランザクションを見つけます。\n
+* ステップ2：トランザクションをタップして詳細を開きます。\n
+* ステップ3：「メモ」セクションをスクロールして、追加したメモを見ることができます。\n
+* ステップ4：編集したい場合は、メモをクリックして必要な変更を加え、保存します。\n
+<b>3. メモの削除</b>\n
+* ステップ1：履歴の中でトランザクションをタップして、その詳細を開きます。\n
+* ステップ2：「メモ」フィールドをタップして、テキストを消去し、トランザクションを保存します。メモは削除されます。</string>
+    <string name="help_t4"><u>4. カテゴリ別トランザクションの表示とグラフ</u></string>
+    <string name="help_desc4"><b>1. ステータスセクションを開く</b>\n
+* ステップ1：「Money Expense &amp; Budget Manager」アプリを開き、メインダッシュボードから「ステータス」セクションに移動します。\n
+* ステップ2：このセクションでは、財務活動を分類するさまざまなレポートが表示されます。\n
+<b>2. 収入と支出のグラフ</b>\n
+* 収入は1色（例：緑）で表示され、各カテゴリでどれくらい稼いだかが示されます。\n
+* 支出は別の色（例：赤）で表示され、各カテゴリでどれくらい支出したかが示されます。\n</string>
+    <string name="help_t5"><u>5. 支払い方法別トランザクションの表示</u></string>
+    <string name="help_desc5">
+        <b>1. 支払い方法でフィルタリング</b>\n
+* ステップ1：「Money Expense &amp; Budget Manager」アプリを開き、メインダッシュボードから「アカウント」セクションに移動します。\n
+* ステップ2：このセクションでは、財務活動を分類するさまざまなレポートが表示されます。\n
+<b>2. フィルタリングされたトランザクションをレビュー</b>\n
+* 選択した支払い方法で行われたすべてのトランザクションのリストが表示されます。\n
+* 各トランザクションについて、以下の詳細を確認できます：\n
+  * 金額\n
+  * 日付と時間\n
+  * カテゴリ\n
+  * トランザクションタイプ（収入または支出）\n
+  * メモ（追加された場合）\n
+<b>3. 支払い方法別の支出と収入の分析</b>\n
+* この機能を使用して、異なる支払い方法でどれだけ支出または収入しているかを分析できます。\n
+* また、どの支払い方法を最も頻繁に使用しているかを明確に把握できます。\n</string>
+    <string name="help_t6"><u>6. モバイル画面ロックとアプリロックの設定によるセキュリティ</u></string>
+    <string name="help_desc6">
+        <b>1. モバイル画面ロックの設定（電話の設定）</b>\n
+* ステップ1：「その他」タブを開き、パスコードメニューを選択します。\n
+* ステップ2：セキュリティまたはロック画面セクションに移動します（デバイスによって異なる場合があります）。\n
+* ステップ3：希望する画面ロック方法を選択します：パターン、PIN、パスワード、または指紋認証（デバイスがサポートしている場合）。\n
+<b>2. 「Money Expense &amp; Budget Manager」アプリのアプリロックを有効にする</b>\n
+* ステップ1：「その他」タブを開き、パスコードメニューを選択します。\n
+* ステップ2：新しいパスワードを設定、パスワードのリセット、パスワードの削除、モバイル画面ロックをパスワードとして設定します。\n
+* ステップ3：希望するアプリロック方法を選択します：\n
+  * PIN：アプリにアクセスするための4桁のコード。\n
+  * パターン：パターンを描いてロックを解除します。\n
+  * 指紋認証/顔認証：バイオメトリックデータを使用して、より速く安全にアクセスします（デバイスがサポートしている場合）。\n
+<b>4. 最大のセキュリティを確保</b>\n
+* デバイスの画面ロックとアプリロックの両方を使用して、セキュリティを強化します。\n
+* より速く、より安全なアクセスのために、バイオメトリック認証を有効にします。\n</string>
+    <string name="help_t7"><u>7. 「Money Expense &amp; Budget Manager」アプリでリマインダーを設定する</u></string>
+    <string name="help_desc7">
+        <b>1. リマインダーセクションを開く</b>\n
+* ステップ1：「Money Expense &amp; Budget Manager」アプリを開き、メインメニューまたは設定から「リマインダー」セクションに移動します。\n
+* ステップ2：「リマインダーを追加」をタップして、新しいリマインダーを作成します。\n
+<b>2. 日付と時間を設定</b>\n
+* ステップ1：リマインダーがトリガーされる日付を選択します。今日、明日、または任意の日付を選ぶことができます。\n
+* ステップ2：リマインダー通知の時間を設定します。通知を受け取る最適な時間を設定できます（朝、午後、または夕方）。\n
+<b>3. メモを追加（オプション）</b>\n
+* ステップ1：必要に応じて、追加の詳細としてメモを追加できます。たとえば、「10月の家賃支払い」や「電気代の支払い」などです。\n
+<b>4. リマインダーを保存</b>\n
+* ステップ1：すべての詳細を入力したら、「保存」または「リマインダーを設定」ボタンをタップします。\n
+* ステップ2：リマインダーはリストに追加され、指定された時間に通知を受け取ります。\n</string>
+    <string name="help_t8"><u>8. 「Money Expense &amp; Budget Manager」アプリで計算機を使用する</u></string>
+    <string name="help_desc8">
+        <b>1. 計算機を開く</b>\n
+* ステップ1：「Money Expense &amp; Budget Manager」アプリを開き、メインメニューまたはトランザクション入力画面の浮動アクションボタンから「計算機」セクションに移動します。\n
+* ステップ2：計算機が開き、数値を入力できるようになります。\n</string>
+    <string name="todo">TODO</string>
+    <string name="income">収入</string>
+    <string name="_00">00</string>
+    <string name="expenses">支出</string>
+    <string name="total">合計</string>
+    <string name="add_account">アカウントを追加</string>
+    <string name="edit_account">アカウントを編集</string>
+    <string name="save">保存</string>
+    <string name="account">アカウント</string>
+    <string name="note">メモ</string>
+    <string name="select_date">日付を選択</string>
+    <string name="select_time">時間を選択</string>
+    <string name="title">タイトル</string>
+    <string name="description">説明</string>
+    <string name="ac">AC</string>
+    <string name="erase">⇐</string>
+    <string name="percentage">%</string>
+    <string name="divide">÷</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiplay">×</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minimize">-</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="add">+</string>
+    <string name="_0">0</string>
+    <string name="dot">.</string>
+    <string name="addminus">+/-</string>
+    <string name="equal">=</string>
+    <string name="right">✓</string>
+    <string name="cap">^</string>
+    <string name="log">log</string>
+    <string name="pi">Pi</string>
+    <string name="cos">Cos</string>
+    <string name="sin">Sin</string>
+    <string name="tan">Tan</string>
+    <string name="udgar">!</string>
+    <string name="add_category">カテゴリーを追加</string>
+    <string name="edit_category">カテゴリを編集</string>
+    <string name="category">カテゴリー</string>
+    <string name="configuration">設定</string>
+    <string name="income_category_setting">収入カテゴリ設定</string>
+    <string name="expense_category_setting">支出カテゴリ設定</string>
+    <string name="income_expense_color">収入・支出の色</string>
+    <string name="passcode">パスコード</string>
+    <string name="reminder">リマインダー</string>
+    <string name="we_value_your_feedback">フィードバックを大切にしています！</string>
+    <string name="send_feedback_via_email">メールでフィードバックを送信</string>
+    <string name="leave_a_review_on_play_store">Playストアでレビューを残す</string>
+    <string name="fill_out_feedback_form">フィードバックフォームに記入</string>
+    <string name="forgot_password">パスワードを忘れた</string>
+    <string name="email">メール</string>
+    <string name="reset_password">パスワードをリセット</string>
+    <string name="note_we_will_sent_link_on_your_mail_for_password_reset">注意：パスワードリセットのためのリンクをメールで送信します</string>
+    <string name="daily_manager_help_center">マネー支出・予算管理ヘルプセンター</string>
+    <string name="login">ログイン</string>
+    <string name="password">パスワード</string>
+    <string name="log_in">ログイン</string>
+    <string name="forgot_password_">パスワードを忘れましたか？</string>
+    <string name="don_t_have_an_account_sign_up_here">アカウントをお持ちでないですか？ <font color="#2196F3">こちらでサインアップ</font></string>
+    <string name="transaction">取引</string>
+    <string name="stats">統計</string>
+    <string name="more">もっと</string>
+    <string name="data_not_available">データは利用できません</string>
+    <string name="enter_passcode">パスコードを入力</string>
+    <string name="enter_4_digit_passcode">4桁のパスコードを入力</string>
+    <string name="submit">送信</string>
+    <string name="delete_passcode">パスコードを削除</string>
+    <string name="set_password">パスワードを設定</string>
+    <string name="delete_password">パスワードを削除</string>
+    <string name="screen_lock_set_as_app_lock">スクリーンロックがアプリロックとして設定されました</string>
+    <string name="disable_app_lock">アプリロックを無効にする</string>
+    <string name="registraion">登録</string>
+    <string name="send_otp">OTPを送信</string>
+    <string name="name">名前</string>
+    <string name="already_have_account_sign_in_here">すでにアカウントをお持ちですか？ <font color="#2196F3">こちらでサインイン</font></string>
+    <string name="title_">タイトル：</string>
+    <string name="reminder_title">リマインダーのタイトル</string>
+    <string name="description_">説明：</string>
+    <string name="reminder_content">リマインダーの内容</string>
+    <string name="pick_date">日付を選択</string>
+    <string name="date">日付</string>
+    <string name="pick_time">時間を選択</string>
+    <string name="time">時間</string>
+    <string name="set_reminder">リマインダーを設定</string>
+    <string name="enter_old_passcode">古いパスコードを入力</string>
+    <string name="enter_new_passcode">新しいパスコードを入力</string>
+    <string name="reset_passcode">パスコードをリセット</string>
+    <string name="set_passcode">パスコードを設定</string>
+    <string name="search">検索</string>
+    <string name="search_notes_ntry">エントリーノートを検索</string>
+    <string name="secure_expense">支出を保護</string>
+    <string name="from">から</string>
+    <string name="expense">支出</string>
+    <string name="income_">収入</string>
+    <string name="expense_">支出</string>
+    <string name="amount">金額</string>
+    <string name="delete">削除</string>
+    <string name="categoy">カテゴリー</string>
+    <string name="no_internet">インターネット接続なし</string>
+    <string name="color_setting">カラー設定</string>
+    <string name="nby_default_income_and_expense_color_is">デフォルトで、収入と支出の色は次の通りです：</string>
+    <string name="income_blue_n_expense_red">収入：<font color="#2196F3">青</font>  \n 支出：<font color="#a12e30">赤</font></string>
+    <string name="user_name">ユーザー名</string>
+    <string name="e_mail">Eメール</string>
+    <string name="accounts">アカウント</string>
+    <string name="no_data_available">データは利用できません</string>
+    <string name="_2024">2024年</string>
+    <string name="settings">設定</string>
+    <string name="ads">広告</string>
+    <string name="configuation">設定</string>
+    <string name="calculator">計算機</string>
+    <string name="feedback">フィードバック</string>
+    <string name="help">ヘルプ</string>
+    <string name="share">共有</string>
+    <string name="logout">ログアウト</string>
+    <string name="mon">月</string>
+    <string name="_00_00">00.00</string>
+    <string name="content">コンテンツ</string>
+    <string name="_29">29</string>
+    <string name="fri">金</string>
+    <string name="_05">05</string>
+    <string name="_1998">1998年</string>
+    <string name="bookmark">ブックマーク</string>
+    <string name="may">5月</string>
+    <!--<string name="facebookId">2059980297789554</string>-->
+    <string name="facebookId">1228930431720691</string>
+    <string name="facebook_client_token">a4869d6eb1dd7325798bc511fc491d75</string>
+    <string name="or">または</string>
+    <string name="transfer">転送</string>
+    <string name="dollar">¥</string>
+    <string name="to">宛先</string>
+    <string name="note_if_you_want_to_secure_your_data_sign_in_here">注：データを保護したい場合は、ここにサインインしてください。</string>
+    <string name="sign_in">サインイン</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="ads_free">アプリの邪魔な広告に疲れましたか？アプリ内購入で広告を削除できます。シームレスで中断のない体験をお楽しみください。目標を優先し、広告なしのアップグレードでアプリの完全な機能をアンロックしましょう。</string>
+    <string name="export_excel">Excelでエクスポート</string>
+    <string name="subuser">サブユーザー</string>
+    <string name="remove_ads">サブスクリプション</string>
+    <string name="change_language">言語を変更</string>
+    <string name="change_currency_">通貨を変更</string>
+    <string name="update_available">更新利用可能</string>
+    <string name="update_note">新しいバージョンのアプリが利用可能です。続行するには更新してください。</string>
+    <string name="update_now">今すぐ更新</string>
+    <string name="later">後で</string>
+
+    <string name="daily">毎日</string>
+    <string name="calendar">カレンダー</string>
+    <string name="monthly">月ごと</string>
+    <string name="note_">ノート</string>
+
+    <string name="weekly_">毎週</string>
+    <string name="monthly_">毎月</string>
+    <string name="anually_">毎年</string>
+    <string name="period_">期間</string>
+    <string name="after_purchase_subscription_restart_app">購入後にアプリを再起動してください</string>
+    <string name="annual">年次</string>
+    <string name="download_your_record_excel_sheet">記録のExcelシートをダウンロード</string>
+    <string name="ads_free_use_application">広告なしでアプリを利用</string>
+    <string name="you_can_use_unlimited_access">無制限にアクセスできます</string>
+    <string name="unlock_all_the_power_of_this_mobile_tool_and_n_enjoy_digital_experiance_loke_never_before">このモバイルツールのすべての機能をアンロックし、これまでにないデジタル体験をお楽しみください！</string>
+    <string name="get_premium">プレミアムを取得</string>
+    <string name="cancel_subscription">サブスクリプションをキャンセル</string>
+    <string name="add_user">ユーザーを追加</string>
+    <string name="start_date">開始日:</string>
+    <string name="end_date">終了日:</string>
+    <string name="delete_reminder">リマインダーを削除</string>
+    <string name="note_otp_sent_on_your_email_id">注: OTPがあなたのメールアドレスに送信されました</string>
+    <string name="enter_otp">OTPを入力</string>
+    <string name="otp">OTP</string>
+    <string name="verify_otp">OTPを確認</string>
+    <string name="a_purchase_will_be_applied_to_your_itunes_a_account_on_confirmation_n_nsubscriptions_will_atomatically_renew_unless_canceled_within_24_hours_before_the_end_of_the_current_period_you_can_cancel_anytime_with_your_gmail_account_setting_any_unused_portion_of_a_free_trial_will_be_forfeited_if_you_purchase_a_subscription">購入は確認時にあなたのGmailアカウントに適用されます。\n\nサブスクリプションは、現在の期間終了の24時間前までにキャンセルしない限り、自動的に更新されます。Gmailアカウントの設定でいつでもキャンセルできます。サブスクリプションを購入した場合、無料試用期間の未使用部分は無効になります。</string>
+
+    <string-array name="spinner_items">
+        <item>@string/weekly_</item>
+        <item>@string/monthly_</item>
+        <item>@string/anually_</item>
+        <item>@string/period_</item>
+    </string-array>
+</resources>
